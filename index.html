@@ -6,137 +6,8 @@
 <meta name="theme-color" content="#1B1035">
 <meta name="description" content="Cours de soutien en ligne de mathématiques, physique et informatique pour les élèves du bac et les étudiants du supérieur. Découvre les cours de Kad Academia.">
 <title>Kad Academia — Cours de soutien en ligne</title>
-<style>
-  :root {
-    --night: #1b1035;
-    --card: #302052;
-    --yellow: #ffd447;
-    --paper: #fff8e8;
-    --lilac: #c9bde3;
-    --ash: #5e536e;
-    --line: #e5dbe5;
-    --page: min(1152px, calc(100% - 80px));
-    font-family: "Avenir Next", Avenir, system-ui, sans-serif;
-    color: var(--night);
-    background: var(--paper);
-  }
-  *, *::before, *::after { box-sizing: border-box; }
-  [hidden] { display: none !important; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; }
-  a { color: inherit; }
-  button { font: inherit; cursor: pointer; }
-  :focus-visible { outline: 3px solid #9864ed; outline-offset: 5px; }
-  h1, h2, h3, p { margin: 0; }
-  .wrap { width: var(--page); margin-inline: auto; }
-  .dark { background: var(--night); color: var(--paper); }
-  .skip { position: absolute; top: 12px; left: 12px; z-index: 3; transform: translateY(-150%); }
-  .skip:focus { transform: none; }
-  header { border-bottom: 1px solid #3c2e53; }
-  .nav { min-height: 77px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
-  .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.13rem; font-weight: 800; text-decoration: none; white-space: nowrap; }
-  .brand b { color: var(--yellow); }
-  .mark { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; background: var(--yellow); color: var(--night); font-size: .8rem; letter-spacing: -.06em; overflow: hidden; }
-  .mark img { width: 100%; height: 100%; object-fit: cover; }
-  .nav ul { display: flex; list-style: none; align-items: center; gap: clamp(15px, 3vw, 38px); padding: 0; margin: 0; }
-  .nav li a { font-size: .88rem; font-weight: 650; text-decoration: none; }
-  .nav li a:hover, .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
-  .btn { display: inline-flex; border: 1px solid transparent; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 10px 18px; border-radius: 9px; font-size: .9rem; font-weight: 800; text-decoration: none; text-align: center; }
-  .btn-solid { color: var(--night); background: var(--yellow); }
-  .btn-solid:hover { background: #ffe383; }
-  .btn-outline { border-color: #625377; color: var(--paper); }
-  .btn-outline:hover { background: var(--card); }
-  .hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; gap: clamp(30px, 5vw, 80px); padding-block: clamp(54px, 8vw, 104px); }
-  .eyebrow { font-size: .73rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
-  .dark .eyebrow { color: var(--yellow); }
-  h1 { max-width: 12ch; margin-block: 15px 23px; font-size: clamp(3.2rem, 6.15vw, 6.05rem); line-height: .99; letter-spacing: -.078em; font-weight: 800; }
-  h1 em { font-style: normal; color: var(--yellow); }
-  .intro { color: var(--lilac); max-width: 45ch; font-size: clamp(1rem, 1.5vw, 1.18rem); line-height: 1.62; }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-  .board { position: relative; display: grid; place-items: center; isolation: isolate; aspect-ratio: 1.22; border-radius: 22px; border: 1px solid #54436c; overflow: hidden; background-color: #281947; background-image: linear-gradient(#ac97d319 1px, transparent 1px), linear-gradient(90deg, #ac97d319 1px, transparent 1px); background-size: 27px 27px; }
-  .board::before, .board::after { content: ""; position: absolute; width: 74%; height: 48%; border: 1px solid #b6a3d799; border-radius: 50%; transform: rotate(-33deg); z-index: -1; }
-  .board::after { transform: rotate(33deg); }
-  .board-note { min-width: 63%; padding: 22px 20px; background: var(--yellow); color: var(--night); border-radius: 8px; text-align: center; transform: rotate(-8deg); box-shadow: 8px 14px 34px #120a29aa; }
-  .board-note strong { white-space: nowrap; font-family: Georgia, serif; font-style: italic; font-size: clamp(1.4rem, 3.3vw, 3rem); font-weight: 600; }
-  .board-note span { display: block; margin-top: 8px; font-weight: 750; font-size: .79rem; }
-  .board i { position: absolute; font-family: Georgia, serif; font-style: italic; color: var(--lilac); font-size: clamp(1rem, 2.25vw, 2.1rem); }
-  .board i:nth-of-type(1) { left: 7%; top: 12%; }
-  .board i:nth-of-type(2) { right: 6%; bottom: 12%; }
-  .board i:nth-of-type(3) { right: 11%; top: 7%; color: var(--yellow); }
-  .band { color: var(--lilac); border-top: 1px solid #3c2e53; }
-  .band .wrap { display: flex; justify-content: center; gap: 12px clamp(14px, 5vw, 56px); flex-wrap: wrap; padding-block: 17px; font-weight: 650; font-size: .79rem; }
-  .band span::before { content: "•"; color: var(--yellow); margin-right: 8px; }
-  .section { padding-block: clamp(52px, 8vw, 96px); }
-  .section h2 { margin-block: 8px 13px; font-size: clamp(2.1rem, 4.2vw, 3.55rem); line-height: 1.06; letter-spacing: -.06em; }
-  .section p { line-height: 1.6; }
-  .section-lead { max-width: 57ch; color: var(--ash); }
-  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 30px; }
-  .course, .video-card { border: 1px solid var(--line); border-radius: 15px; background: #fffdf8; }
-  .course { padding: clamp(19px, 2.4vw, 29px); }
-  .course .eyebrow, .videos .eyebrow { color: #664399; }
-  .course h3, .video-card h3 { margin-block: 7px 10px; letter-spacing: -.035em; font-size: clamp(1.17rem, 1.7vw, 1.4rem); line-height: 1.2; }
-  .course p:last-child, .video-copy > p:last-of-type { color: var(--ash); font-size: .93rem; }
-  .video-channel { margin-top: 21px; }
-  .videos { background: #f1eafb; }
-  .video-card { overflow: hidden; }
-  .video-cover { position: relative; display: grid; place-items: center; width: 100%; aspect-ratio: 16 / 8.6; border: 0; color: var(--paper); background: var(--night); isolation: isolate; }
-  .video-cover:focus-visible { outline-offset: -5px; }
-  .video-cover { background-image: radial-gradient(#c9bde348 1px, transparent 1px); background-size: 15px 15px; }
-  .video-card:nth-child(2) .video-cover { background-color: #372358; }
-  .video-card:nth-child(3) .video-cover { background-color: #24163e; }
-  .formula { font: italic clamp(1.85rem, 3vw, 2.85rem) Georgia, serif; color: var(--lilac); transform: rotate(-8deg); }
-  .play { position: absolute; bottom: 12px; right: 12px; display: grid; place-items: center; width: 43px; height: 43px; border-radius: 50%; background: var(--yellow); color: var(--night); font-size: .9rem; }
-  .video-cover:hover .play { background: var(--paper); }
-  .video-copy { padding: 19px; }
-  .video-copy .text-link { display: inline-block; margin-top: 15px; }
-  .catalog { padding-top: clamp(38px, 6vw, 72px); }
-  .catalog-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; align-items: start; margin-top: 24px; }
-  .catalog-group { border: 1px solid var(--line); border-radius: 12px; background: #fffdf8; }
-  .catalog-group summary { cursor: pointer; padding: 16px; font-weight: 800; }
-  .catalog-group ul { list-style: none; padding: 0 16px 8px; margin: 0; }
-  .catalog-group li { border-top: 1px solid var(--line); }
-  .catalog-video { display: flex; gap: 10px; align-items: baseline; padding: 10px 0; line-height: 1.45; text-decoration: none; }
-  .catalog-video:hover { text-decoration: underline; text-underline-offset: 4px; }
-  .catalog-video span { color: #664399; font-size: .75rem; }
-  .text-link { font-size: .86rem; font-weight: 800; text-decoration: none; }
-  .contact .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 350px); align-items: start; gap: 24px; }
-  .contact .intro { max-width: 52ch; }
-  .contact address { display: grid; justify-items: start; gap: 12px; font-style: normal; }
-  .contact address .text-link { overflow-wrap: anywhere; }
-  .collaboration { grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid #3c2e53; }
-  .collaboration h3 { margin-bottom: 6px; font-size: 1.24rem; }
-  .collaboration p { color: var(--lilac); }
-  .collaboration .text-link { display: inline-block; margin-top: 10px; color: var(--yellow); }
-  footer { border-top: 1px solid #3c2e53; }
-  footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding-block: 20px; }
-  footer p { font-size: .8rem; color: var(--lilac); }
-  dialog { width: min(780px, calc(100% - 28px)); max-height: calc(100% - 32px); border: 1px solid #665285; border-radius: 16px; color: var(--paper); background: var(--night); padding: clamp(12px, 2.5vw, 22px); }
-  dialog::backdrop { background: #140923e6; }
-  .dialog-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
-  .dialog-bar h2 { font-size: clamp(1rem, 3vw, 1.35rem); }
-  .dialog-bar button { padding: 5px 10px; background: var(--card); color: var(--paper); border: 1px solid #766294; border-radius: 6px; }
-  .player iframe { display: block; width: 100%; aspect-ratio: 16/9; border: 0; background: #000; }
-  dialog .text-link { display: inline-block; margin-top: 13px; color: var(--yellow); }
-  @media (max-width: 760px) {
-    :root { --page: calc(100% - 40px); }
-    .nav { min-height: 68px; }
-    .nav ul { gap: 12px; }
-    .nav li a { font-size: .8rem; }
-    .nav .btn { min-height: 38px; padding: 7px 10px; }
-    .hero { grid-template-columns: 1fr; }
-    .board { width: 100%; max-width: 520px; aspect-ratio: 1.65; }
-    .board-note strong { font-size: clamp(1.5rem, 6vw, 2.5rem); }
-    .grid, .catalog-groups { grid-template-columns: 1fr; }
-    .contact .wrap { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 400px) {
-    :root { --page: calc(100% - 32px); }
-    .nav li:first-child { display: none; }
-    .brand { font-size: 1rem; gap: 7px; }
-    .mark { width: 31px; height: 31px; }
-  }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-</style>
+<link rel="stylesheet" href="site.css">
+<link rel="alternate" hreflang="ar" href="ar.html">
 </head>
 <body id="accueil">
 <a class="skip btn btn-solid" href="#contenu">Aller au contenu</a>
@@ -147,6 +18,7 @@
       <li><a href="#cours">Les cours</a></li>
       <li><a href="#videos">Vidéos</a></li>
       <li><a class="btn btn-outline" href="#contact">Contact</a></li>
+      <li><a class="language-link" href="ar.html" lang="ar" hreflang="ar">العربية</a></li>
     </ul>
   </nav>
 </header>
@@ -341,34 +213,6 @@
   <div class="player"></div>
   <a class="text-link" target="_blank" rel="noopener">Ouvrir sur YouTube ↗</a>
 </dialog>
-<script>
-  const dialog = document.querySelector("dialog");
-  const player = dialog.querySelector(".player");
-  for (const trigger of document.querySelectorAll("[data-video]")) {
-    trigger.addEventListener("click", (event) => {
-      const catalogLink = trigger.matches("a");
-      const card = trigger.closest("article");
-      const link = catalogLink ? trigger : card.querySelector("a");
-      if (location.protocol === "file:") {
-        if (!catalogLink) window.location.assign(link.href);
-        return;
-      }
-      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      const id = trigger.dataset.video;
-      const title = catalogLink ? trigger.querySelector(".video-title").textContent : card.querySelector("h3").textContent;
-      const frame = document.createElement("iframe");
-      frame.title = title;
-      frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
-      frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-      frame.referrerPolicy = "strict-origin-when-cross-origin";
-      dialog.querySelector("h2").textContent = title;
-      dialog.querySelector("a").href = link.href;
-      player.replaceChildren(frame);
-      dialog.showModal();
-    });
-  }
-  dialog.addEventListener("close", () => player.replaceChildren());
-</script>
+<script src="player.js"></script>
 </body>
 </html>
