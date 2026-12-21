@@ -35,6 +35,41 @@
     <p id="resource-empty" hidden>Aucune fiche ne correspond. Essaie une autre recherche ou réinitialise les filtres.</p>
 
     <!-- Pour chaque nouveau chapitre : ajouter ici un article data-track, data-subject, data-chapter, id unique. -->
+    <article class="resource-sheet" id="limites-continuite" data-track="sm-a sm-b" data-subject="maths" data-chapter="limites et continuité, prolongement, théorème des valeurs intermédiaires, fonction réciproque, racine">
+      <p class="eyebrow">Mathématiques · Analyse · 2e bac Sciences maths A et B</p>
+      <h2>Limites et continuité</h2>
+      <p>Une limite décrit le comportement de la fonction près d’un point ; elle ne dépend pas de la valeur de la fonction au point lui-même. Commence toujours par déterminer le domaine et le côté d’approche.</p>
+      <h3>Résumé du cours</h3>
+      <ol class="fiches-list">
+        <li><strong>Limites à gauche et à droite.</strong> Si les deux côtés du domaine approchent a, la limite en a existe si les limites à gauche et à droite coïncident. À une extrémité du domaine, on n’étudie que le côté accessible. Pour une limite infinie d’un quotient, analyse les signes avant de conclure.</li>
+        <li><strong>Formes indéterminées.</strong> Les formes 0/0, ∞/∞, ∞ − ∞ et 0 × ∞ ne donnent pas la limite. Simplifie l’expression sur un voisinage où elle est définie : factorise, divise par le terme dominant, rationalise ou utilise un encadrement. Pour deux radicaux, (√A − √B)(√A + √B) = A − B là où A et B sont positifs ou nuls.</li>
+        <li><strong>Continuité et prolongement.</strong> En a, f est continue si elle y est définie et si sa limite y vaut f(a). Si f n’est pas définie en a mais admet une limite finie ℓ, poser f̃(a) = ℓ et f̃(x) = f(x) ailleurs donne le seul prolongement continu en ce point.</li>
+        <li><strong>Théorème des valeurs intermédiaires.</strong> Si f est continue sur [a,b], elle prend toute valeur comprise entre f(a) et f(b). Si f(a) et f(b) sont de signes opposés, l’équation f(x) = 0 admet une solution dans ]a,b[. Pour en garantir l’unicité, on peut établir que f est strictement monotone. Une dichotomie permet ensuite de resserrer l’encadrement.</li>
+        <li><strong>Fonction réciproque.</strong> Une fonction continue et strictement monotone sur un intervalle I est bijective de I vers son image f(I). Sa réciproque est continue, de même sens de variation, et vérifie f⁻¹(y) = x si et seulement si y = f(x). Aux bords, détermine l’image à partir des valeurs atteintes et des limites.</li>
+      </ol>
+      <p class="method"><strong>Réflexe :</strong> sépare « calculer la limite », « établir l’existence d’une solution » et « démontrer son unicité ». Chacune de ces tâches demande une justification différente.</p>
+      <h3>Exercices et corrigés</h3>
+      <div class="resource-practice">
+        <section aria-labelledby="lim-radicaux">
+          <h4 id="lim-radicaux">1. Une limite avec radicaux</h4>
+          <p>Pour 0 &lt; |x| &lt; 1, on pose f(x) = (√(1+x) − √(1−x) − x)/x³. Détermine la limite en 0 sans développement de Taylor, puis donne le prolongement continu en 0.</p>
+          <details><summary>Afficher le corrigé de la limite</summary>
+            <p>Pose S = √(1+x) + √(1−x). Une première multiplication par le conjugué donne √(1+x) − √(1−x) = 2x/S, donc f(x) = (2−S)/(Sx²).</p>
+            <p>Comme S² = 2 + 2√(1−x²), on a (2−S)(2+S) = 2(1−√(1−x²)). Rationalise encore : 1−√(1−x²) = x²/(1+√(1−x²)).</p>
+            <p>Il vient f(x) = 2/[S(2+S)(1+√(1−x²))]. Quand x tend vers 0, S tend vers 2 et le dénominateur tend vers 16, des deux côtés. La limite vaut <strong>1/8</strong> ; c’est la valeur du prolongement en 0.</p>
+          </details>
+        </section>
+        <section aria-labelledby="lim-inverse">
+          <h4 id="lim-inverse">2. Deux limites d’une réciproque</h4>
+          <p>Soit g(x) = x + √x sur [0,+∞[. Prouve que g est une bijection de [0,+∞[ vers [0,+∞[. Pour a ≥ 0, note u(a) = g⁻¹(a). Détermine la limite de u(a)/a² quand a → 0⁺ et de u(a)/a quand a → +∞.</p>
+          <details><summary>Afficher le corrigé de la réciproque</summary>
+            <p>La fonction g est continue et strictement croissante, g(0) = 0 et g(x) → +∞. Ainsi son image est [0,+∞[, par continuité ; la stricte croissance donne l’unicité de chaque antécédent.</p>
+            <p>Écris a = u + √u, avec u = u(a). Pour a &gt; 0, on a u &gt; 0. Comme 0 ≤ √u ≤ a, u tend vers 0 lorsque a → 0⁺. Alors u/a² = 1/(1+√u)² tend vers <strong>1</strong>.</p>
+            <p>Quand a → +∞, u tend vers +∞ : autrement, des valeurs bornées de u donneraient des valeurs bornées de a. Finalement, u/a = 1/(1+1/√u) tend vers <strong>1</strong>.</p>
+          </details>
+        </section>
+      </div>
+    </article>
     <article class="resource-sheet" id="travail-energies" data-track="pc sm-a sm-b" data-subject="physique" data-chapter="travail et énergies, oscillations, ressort, pendule">
       <p class="eyebrow">Physique · Mécanique · 2e bac PC / SM A et B</p>
       <h2>Travail et énergies</h2>
