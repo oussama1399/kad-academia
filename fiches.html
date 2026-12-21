@@ -47,6 +47,40 @@
         <li><strong>Théorème des valeurs intermédiaires.</strong> Si f est continue sur [a,b], elle prend toute valeur comprise entre f(a) et f(b). Si f(a) et f(b) sont de signes opposés, l’équation f(x) = 0 admet une solution dans ]a,b[. Pour en garantir l’unicité, on peut établir que f est strictement monotone. Une dichotomie permet ensuite de resserrer l’encadrement.</li>
         <li><strong>Fonction réciproque.</strong> Une fonction continue et strictement monotone sur un intervalle I est bijective de I vers son image f(I). Sa réciproque est continue, de même sens de variation, et vérifie f⁻¹(y) = x si et seulement si y = f(x). Aux bords, détermine l’image à partir des valeurs atteintes et des limites.</li>
       </ol>
+      <div class="lesson-diagrams" aria-label="Schémas du chapitre">
+<figure class="lesson-diagram">
+  <svg viewBox="0 0 420 220" role="img" aria-label="Deux branches rejoignent le point ouvert (1, 2) et un point plein est situé à (1, 3)."><path class="d-axis" d="M44 18v163h354 M40 24l4-6 4 6 M392 177l6 4-6 4"/>
+  <path class="d-guide" d="M44 106h154v75 M44 58h154"/>
+  <path class="d-line" d="M61 161L188 110M208 102l148-59"/>
+  <path class="d-line" d="M128 134l25-10m-6-1 6 1-4 5 M269 78l-25 10m6 1-6-1 4-5"/>
+  <circle class="d-hole" cx="198" cy="106" r="6"/>
+  <circle class="d-dot" cx="198" cy="58" r="5"/>
+  <text x="24" y="111">2</text><text x="24" y="63">3</text>
+  <text x="198" y="202" text-anchor="middle">1</text><text x="381" y="203">x</text>
+  <text x="222" y="56">f(1) = 3</text><text x="222" y="130">limite = 2</text></svg>
+  <figcaption><strong>Valeur et limite.</strong> Les deux côtés tendent vers 2, même si f(1) vaut 3.</figcaption>
+</figure><figure class="lesson-diagram">
+  <svg viewBox="0 0 420 220" role="img" aria-label="Une courbe continue et strictement croissante traverse une fois la droite horizontale y égale k entre a et b."><path class="d-axis" d="M44 18v163h354 M40 24l4-6 4 6 M392 177l6 4-6 4"/>
+  <path class="d-guide" d="M44 108h343 M99 154v27 M214 108v73 M344 52v129"/>
+  <path class="d-line" d="M99 154C147 146 178 131 214 108S298 63 344 52"/>
+  <circle class="d-dot" cx="99" cy="154" r="5"/><circle class="d-dot" cx="214" cy="108" r="5"/><circle class="d-dot" cx="344" cy="52" r="5"/>
+  <text x="28" y="111">k</text><text x="99" y="202" text-anchor="middle">a</text>
+  <text x="214" y="202" text-anchor="middle">c</text><text x="344" y="202" text-anchor="middle">b</text>
+  <text x="107" y="172">f(a)</text><text x="351" y="50">f(b)</text></svg>
+  <figcaption><strong>TVI.</strong> La continuité assure un passage par k. Ici, la stricte croissance rend ce passage unique.</figcaption>
+</figure><figure class="lesson-diagram">
+  <svg viewBox="0 0 420 220" role="img" aria-label="Les graphes de y égale 2x et y égale x sur 2, avec des axes de même échelle, sont symétriques par rapport à y égale x. Les points (1,2) et (2,1) se correspondent."><path class="d-axis" d="M120 16v165h200 M116 22l4-6 4 6 M314 177l6 4-6 4"/>
+  <path class="d-guide" d="M120 181l151-151 M162 97h42v42h-42z"/>
+  <path class="d-line" d="M120 181l77-154"/>
+  <path class="d-alt" d="M120 181l168-84"/>
+  <circle class="d-dot" cx="162" cy="97" r="5"/><circle class="d-dot-alt" cx="204" cy="139" r="5"/>
+  <text x="75" y="75">f(x)=2x</text><text x="220" y="34">y=x</text>
+  <text x="211" y="158">f⁻¹(x)=x/2</text>
+  <text x="162" y="202" text-anchor="middle">1</text><text x="204" y="202" text-anchor="middle">2</text>
+  <text x="101" y="143">1</text><text x="101" y="101">2</text></svg>
+  <figcaption><strong>Réciproque.</strong> La réflexion par rapport à y = x échange les coordonnées : (1, 2) devient (2, 1).</figcaption>
+</figure>
+      </div>
       <p class="method"><strong>Réflexe :</strong> sépare « calculer la limite », « établir l’existence d’une solution » et « démontrer son unicité ». Chacune de ces tâches demande une justification différente.</p>
       <h3>Exercices et corrigés</h3>
       <div class="resource-practice">
@@ -81,6 +115,27 @@
         <li><strong>Énergies potentielles :</strong> E<sub>pp</sub> = mgz avec une origine de l’altitude choisie ; E<sub>pe</sub> = ½kx² pour un ressort idéal, avec k en N/m et x l’allongement algébrique depuis sa longueur à vide. Le travail de chaque force conservative vaut l’opposé de la variation de l’énergie potentielle correspondante.</li>
         <li><strong>Énergie mécanique :</strong> E<sub>m</sub> = E<sub>c</sub> + ΣE<sub>p</sub>. Sa variation égale la somme des travaux des forces dont l’effet n’est pas compté dans les énergies potentielles. Si cette somme est nulle, E<sub>m</sub> se conserve ; des frottements résistants peuvent la diminuer.</li>
       </ol>
+      <div class="lesson-diagrams" aria-label="Schémas du chapitre">
+<figure class="lesson-diagram">
+  <svg viewBox="0 0 420 220" role="img" aria-label="Déplacement vers la droite. Une force dans le même sens produit un travail positif, une force verticale produit un travail nul, une force opposée produit un travail négatif."><text x="210" y="26" text-anchor="middle">Déplacement AB vers la droite</text>
+  <path class="d-guide" d="M17 119h386"/>
+  <path class="d-line" d="M43 112h57m-8-7 8 7-8 7 M210 112V57m-7 8 7-8 7 8 M370 112h-57m8-7-8 7 8 7"/>
+  <circle class="d-dot" cx="43" cy="112" r="4"/><circle class="d-dot" cx="210" cy="112" r="4"/><circle class="d-dot" cx="370" cy="112" r="4"/>
+  <text x="70" y="148" text-anchor="middle">α = 0°</text><text x="210" y="148" text-anchor="middle">α = 90°</text><text x="350" y="148" text-anchor="middle">α = 180°</text>
+  <text x="70" y="173" text-anchor="middle">W &gt; 0</text><text x="210" y="173" text-anchor="middle">W = 0</text><text x="350" y="173" text-anchor="middle">W &lt; 0</text>
+  <text x="70" y="198" text-anchor="middle">Moteur</text><text x="210" y="198" text-anchor="middle">Nul</text><text x="350" y="198" text-anchor="middle">Résistant</text></svg>
+  <figcaption><strong>Signe du travail.</strong> C’est la composante de la force le long du déplacement qui compte.</figcaption>
+</figure><figure class="lesson-diagram">
+  <svg viewBox="0 0 420 220" role="img" aria-label="Deux barres de même hauteur : à une extrémité du ressort, seule l’énergie potentielle vaut 0,25 joule ; à l’équilibre, seule l’énergie cinétique vaut 0,25 joule."><path class="d-axis" d="M52 32v126h320"/>
+  <path class="d-guide" d="M52 56h320"/>
+  <text x="44" y="60" text-anchor="end">0,25 J</text>
+  <rect x="102" y="56" width="45" height="102" rx="5" class="d-dot"/><rect x="270" y="56" width="45" height="102" rx="5" class="d-dot-alt"/>
+  <text class="d-bar-label" x="124" y="110" text-anchor="middle">Epe</text><text class="d-bar-label" x="292" y="110" text-anchor="middle">Ec</text>
+  <text x="124" y="184" text-anchor="middle">Extrémité</text><text x="292" y="184" text-anchor="middle">Équilibre</text>
+  <text x="124" y="204" text-anchor="middle">v = 0</text><text x="292" y="204" text-anchor="middle">x = 0</text></svg>
+  <figcaption><strong>Même énergie totale.</strong> Pour le ressort idéal de l’exercice A, l’énergie potentielle et l’énergie cinétique s’échangent sans perte.</figcaption>
+</figure>
+      </div>
       <p class="method"><strong>Réflexe :</strong> choisis le système et les deux positions, fixe les zéros des énergies potentielles, puis liste les forces. Si la somme des travaux restants est nulle, écris E<sub>m</sub>(A) = E<sub>m</sub>(B). La formule F × AB × cos α ne s’applique pas directement à la force variable du ressort.</p>
       <h3>Exercices et corrigés</h3>
       <div class="resource-practice">
