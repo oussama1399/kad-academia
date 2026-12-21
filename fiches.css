@@ -1,0 +1,32 @@
+.resource-header{padding-block:clamp(36px,7vw,78px);background:var(--night);color:var(--paper)}
+.resource-header h1{max-width:none;font-size:clamp(2.65rem,6vw,5rem);margin-bottom:15px}
+.resource-header .intro{max-width:60ch}
+.resource-content{padding-block:clamp(28px,5vw,65px)}
+.resource-toolbar{background:#fffdf8;border:1px solid var(--line);padding:16px;border-radius:12px;display:grid;grid-template-columns:1fr 1fr 2fr auto;gap:12px;align-items:end}
+.resource-toolbar label{display:grid;gap:6px;min-width:0;font-size:.88rem;font-weight:700}
+.resource-toolbar select,.resource-toolbar input{width:100%;min-width:0;font:inherit;min-height:43px;padding:6px 9px;border:1px solid #b7a7bf;border-radius:8px;background:white;color:var(--night)}
+.resource-count{margin-block:14px;color:var(--ash)}
+.resource-sheet{scroll-margin-top:20px;background:#fffdf8;border:1px solid var(--line);border-radius:18px;padding:clamp(16px,4vw,40px);margin-block:20px;color:var(--night);line-height:1.62}
+.resource-sheet h2{font-size:clamp(1.65rem,4vw,2.65rem);line-height:1.1;margin-block:.25em .4em}
+.resource-sheet h3{margin-block:25px 9px}
+.resource-sheet h4{margin-block:8px}
+.resource-sheet .fiches-list{padding-inline-start:1.25em}
+.resource-sheet .fiches-list li+li{margin-top:.6em}
+.resource-sheet .method{background:#f1eafa;padding:14px 16px;border-radius:8px}
+.resource-sheet details{background:#f1eafa;border-radius:9px;margin-top:10px;padding:9px 12px}
+.resource-sheet summary{cursor:pointer;font-weight:750;min-height:40px;display:list-item;padding-block:6px}
+.resource-sheet details p{margin-block:5px 10px}
+.resource-practice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.resource-practice section{border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0}
+.physics-sim{border-radius:10px;background:#f8f2ff;padding:10px;margin:14px 0 0}
+.physics-sim svg{display:block;width:100%;height:auto;}
+.physics-sim figcaption{font-size:.9rem;margin-block:8px}
+.sim-controls{display:flex;flex-wrap:wrap;gap:8px}
+.sim-controls .btn,.resource-toolbar .btn{min-height:43px;padding:6px 12px;border:1px solid #b7a7bf;background:#fff8e9}
+.physics-sim .sim-bars{display:grid;gap:5px}
+.physics-sim label{display:grid;grid-template-columns:8.2rem minmax(0,1fr);align-items:center;font-size:.87rem}
+.physics-sim progress{width:100%;accent-color:#6d3b99}
+.physics-sim progress.kinetic{accent-color:#a7601d}
+@media(max-width:700px){.resource-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}.resource-practice{grid-template-columns:1fr}}
+@media(max-width:440px){.resource-toolbar{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

@@ -140,3 +140,9 @@
     .nav { flex-wrap: wrap; gap: 8px; padding-block: 10px; }
     .nav ul { margin-inline-start: auto; }
   }
+
+  /* Permet le retour à la ligne du menu enrichi sur téléphone. */
+  @media (max-width: 620px) {
+    .nav-resource { flex-wrap: wrap; gap: 10px 16px; padding-block: 10px; }
+    .nav-resource ul { flex-wrap: wrap; margin-inline-start: 0; }
+  }
