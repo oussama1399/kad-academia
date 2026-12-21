@@ -30,3 +30,18 @@
 @media(max-width:700px){.resource-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}.resource-practice{grid-template-columns:1fr}}
 @media(max-width:440px){.resource-toolbar{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+/* Schémas pédagogiques dans le corps des fiches */
+.lesson-diagrams{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px;margin:20px 0}
+.lesson-diagram{margin:0;padding:10px;background:#f7f0ff;border:1px solid var(--line);border-radius:12px;min-width:0}
+.lesson-diagram svg{display:block;width:100%;height:auto;color:var(--night)}
+.lesson-diagram svg text{font-family:system-ui,sans-serif;font-size:15px;fill:currentColor}
+.lesson-diagram svg .d-bar-label{fill:white;font-weight:750}
+.lesson-diagram figcaption{font-size:.9rem;line-height:1.45;padding:5px 3px}
+.d-axis,.d-guide,.d-line,.d-alt{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.d-axis{stroke:#665875;stroke-width:1.7}
+.d-guide{stroke:#8c779e;stroke-width:1.3;stroke-dasharray:5 4}
+.d-line{stroke:#66418e;stroke-width:3}
+.d-alt{stroke:#925021;stroke-width:3}
+.d-hole{fill:#f7f0ff;stroke:#66418e;stroke-width:2.5}
+.d-dot{fill:#66418e}
+.d-dot-alt{fill:#925021}
