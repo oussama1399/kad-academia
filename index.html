@@ -89,6 +89,15 @@
   .video-cover:hover .play { background: var(--paper); }
   .video-copy { padding: 19px; }
   .video-copy .text-link { display: inline-block; margin-top: 15px; }
+  .catalog { padding-top: clamp(38px, 6vw, 72px); }
+  .catalog-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; align-items: start; margin-top: 24px; }
+  .catalog-group { border: 1px solid var(--line); border-radius: 12px; background: #fffdf8; }
+  .catalog-group summary { cursor: pointer; padding: 16px; font-weight: 800; }
+  .catalog-group ul { list-style: none; padding: 0 16px 8px; margin: 0; }
+  .catalog-group li { border-top: 1px solid var(--line); }
+  .catalog-video { display: flex; gap: 10px; align-items: baseline; padding: 10px 0; line-height: 1.45; text-decoration: none; }
+  .catalog-video:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .catalog-video span { color: #664399; font-size: .75rem; }
   .text-link { font-size: .86rem; font-weight: 800; text-decoration: none; }
   .contact .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 350px); align-items: start; gap: 24px; }
   .contact .intro { max-width: 52ch; }
@@ -117,7 +126,7 @@
     .hero { grid-template-columns: 1fr; }
     .board { width: 100%; max-width: 520px; aspect-ratio: 1.65; }
     .board-note strong { font-size: clamp(1.5rem, 6vw, 2.5rem); }
-    .grid { grid-template-columns: 1fr; }
+    .grid, .catalog-groups { grid-template-columns: 1fr; }
     .contact .wrap { grid-template-columns: 1fr; }
   }
   @media (max-width: 400px) {
@@ -183,7 +192,7 @@
   <section class="section videos" id="videos" aria-labelledby="videos-title">
     <div class="wrap">
       <h2 id="videos-title">Exemples de cours</h2>
-      <p class="section-lead">Trois vidéos pour découvrir ma façon d’expliquer.</p>
+      <p class="section-lead">Trois vidéos pour découvrir ma façon d’expliquer. <a href="#catalogue">Voir toutes les vidéos</a>.</p>
       <div class="grid">
         <article class="video-card">
           <button class="video-cover" type="button" aria-label="Lire Travail et énergie cinétique" data-video="IyMMkOT9vsQ"><span class="formula" aria-hidden="true">E<sub>c</sub> = ½ mv²</span><span class="play" aria-hidden="true">▶</span></button>
@@ -212,6 +221,89 @@
             <a class="text-link" href="https://www.youtube.com/watch?v=5vDRyU-yXMY">Voir sur YouTube ↗</a>
           </div>
         </article>
+      </div>
+      <div class="catalog" id="catalogue">
+        <h2>Toutes les vidéos</h2>
+        <p class="section-lead">37 vidéos. Le symbole † signale un niveau estimé.</p>
+        <div class="catalog-groups">
+          <details class="catalog-group">
+            <summary>1er bac · Physique (4)</summary>
+            <ul>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=IyMMkOT9vsQ" data-video="IyMMkOT9vsQ"><span aria-hidden="true">▶</span> <strong class="video-title">Travail et énergie cinétique</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=vLN4ejs4GRg" data-video="vLN4ejs4GRg"><span aria-hidden="true">▶</span> <strong class="video-title">Travail et puissance</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=pMO2D1U-pXg" data-video="pMO2D1U-pXg"><span aria-hidden="true">▶</span> <strong class="video-title">Travail et puissance · Partie 2 †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=y0o3lb4-dW0" data-video="y0o3lb4-dW0"><span aria-hidden="true">▶</span> <strong class="video-title">Travail et puissance · Partie 2 (autre vidéo) †</strong></a></li>
+            </ul>
+          </details>
+          <details class="catalog-group">
+            <summary>2e bac · Mathématiques (1)</summary>
+            <ul>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=LwyH1OugSqM" data-video="LwyH1OugSqM"><span aria-hidden="true">▶</span> <strong class="video-title">Limites</strong></a></li>
+            </ul>
+          </details>
+          <details class="catalog-group">
+            <summary>Supérieur · Mathématiques (14)</summary>
+            <ul>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=YWfcXgpc2_0" data-video="YWfcXgpc2_0"><span aria-hidden="true">▶</span> <strong class="video-title">Intégrale de Riemann †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=jqzbDUKvWaA" data-video="jqzbDUKvWaA"><span aria-hidden="true">▶</span> <strong class="video-title">Algèbre 2 · Série d’exercices sur les espaces vectoriels</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=g3trLHnU4tM" data-video="g3trLHnU4tM"><span aria-hidden="true">▶</span> <strong class="video-title">Intégrale de Riemann · Série 1 †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=rRpYmrMFObE" data-video="rRpYmrMFObE"><span aria-hidden="true">▶</span> <strong class="video-title">Espaces vectoriels · Partie 2 †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=tkChmWAVQTE" data-video="tkChmWAVQTE"><span aria-hidden="true">▶</span> <strong class="video-title">Atelier de calcul d’intégrales †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=0em-6aE_Vuk" data-video="0em-6aE_Vuk"><span aria-hidden="true">▶</span> <strong class="video-title">Série d’exercices sur les espaces vectoriels †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=PMquoz7zzk4" data-video="PMquoz7zzk4"><span aria-hidden="true">▶</span> <strong class="video-title">Intégrale généralisée †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=wlMD3qkiP1A" data-video="wlMD3qkiP1A"><span aria-hidden="true">▶</span> <strong class="video-title">Noyau et image d’une application linéaire †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=58JwdHLWjt4" data-video="58JwdHLWjt4"><span aria-hidden="true">▶</span> <strong class="video-title">Intégrale de Riemann · Partie 2 †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=h6RRx7vty7A" data-video="h6RRx7vty7A"><span aria-hidden="true">▶</span> <strong class="video-title">Formules de Taylor †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=OKuwfARLDk0" data-video="OKuwfARLDk0"><span aria-hidden="true">▶</span> <strong class="video-title">Série sur les intégrales généralisées †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=wW13ZaCwliA" data-video="wW13ZaCwliA"><span aria-hidden="true">▶</span> <strong class="video-title">Familles libres, génératrices et bases †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=5vDRyU-yXMY" data-video="5vDRyU-yXMY"><span aria-hidden="true">▶</span> <strong class="video-title">Espaces vectoriels · Partie 1 †</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=Qa9eO-DaU_o" data-video="Qa9eO-DaU_o"><span aria-hidden="true">▶</span> <strong class="video-title">Algèbre 2 · Calcul matriciel, partie 1</strong></a></li>
+            </ul>
+          </details>
+          <details class="catalog-group">
+            <summary>Supérieur · Physique (1)</summary>
+            <ul>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=h8LyEt4PrI4" data-video="h8LyEt4PrI4"><span aria-hidden="true">▶</span> <strong class="video-title">Électronique numérique · Semestre 4</strong></a></li>
+            </ul>
+          </details>
+          <details class="catalog-group">
+            <summary>Optique, électrostatique et autres cours (8)</summary>
+            <ul>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=WA_apKLT2rI" data-video="WA_apKLT2rI"><span aria-hidden="true">▶</span> <strong class="video-title">Solutions électrolytiques</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=i8ArdIDrAO4" data-video="i8ArdIDrAO4"><span aria-hidden="true">▶</span> <strong class="video-title">Électrostatique · Partie 1</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=AEexJemA8wk" data-video="AEexJemA8wk"><span aria-hidden="true">▶</span> <strong class="video-title">Dl</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=xZL789mYSzw" data-video="xZL789mYSzw"><span aria-hidden="true">▶</span> <strong class="video-title">Électrostatique · Partie 2</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=WVgEtzPmORA" data-video="WVgEtzPmORA"><span aria-hidden="true">▶</span> <strong class="video-title">Optique · Partie 2</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=m1fBpnZGepA" data-video="m1fBpnZGepA"><span aria-hidden="true">▶</span> <strong class="video-title">Optique · Partie 3</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=C-1YfWM6yAM" data-video="C-1YfWM6yAM"><span aria-hidden="true">▶</span> <strong class="video-title">Optique · Chapitre 1</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=5JdnaWiGsWI" data-video="5JdnaWiGsWI"><span aria-hidden="true">▶</span> <strong class="video-title">Résumé d’optique géométrique</strong></a></li>
+            </ul>
+          </details>
+          <details class="catalog-group">
+            <summary>Informatique · Cours commun (1)</summary>
+            <ul>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=u5QE5texuvs" data-video="u5QE5texuvs"><span aria-hidden="true">▶</span> <strong class="video-title">Fondamentaux de l’informatique</strong></a></li>
+            </ul>
+          </details>
+          <details class="catalog-group">
+            <summary>Développement informatique (4)</summary>
+            <ul>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=JJ44aZ3JggI" data-video="JJ44aZ3JggI"><span aria-hidden="true">▶</span> <strong class="video-title">Algorithmique &amp; Python</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=WZdK3TLfnBo" data-video="WZdK3TLfnBo"><span aria-hidden="true">▶</span> <strong class="video-title">Programmation orientée objet en Python</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=SzYX2qBr80o" data-video="SzYX2qBr80o"><span aria-hidden="true">▶</span> <strong class="video-title">Bases de données et SQL</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=z-9VrIcbNSM" data-video="z-9VrIcbNSM"><span aria-hidden="true">▶</span> <strong class="video-title">Développement web</strong></a></li>
+            </ul>
+          </details>
+          <details class="catalog-group">
+            <summary>Réseaux informatiques (4)</summary>
+            <ul>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=b7PgLqcbrB0" data-video="b7PgLqcbrB0"><span aria-hidden="true">▶</span> <strong class="video-title">Bases du réseau</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=BkklROCxfiY" data-video="BkklROCxfiY"><span aria-hidden="true">▶</span> <strong class="video-title">Adressage et services réseaux</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=k-Pm-maMUj0" data-video="k-Pm-maMUj0"><span aria-hidden="true">▶</span> <strong class="video-title">Systèmes et maintenance</strong></a></li>
+              <li><a class="catalog-video" href="https://www.youtube.com/watch?v=ocfbMhHmW9E" data-video="ocfbMhHmW9E"><span aria-hidden="true">▶</span> <strong class="video-title">Sécurité et diagnostic réseaux</strong></a></li>
+            </ul>
+          </details>
+        </div>
       </div>
       <p class="video-channel"><a class="text-link" href="https://www.youtube.com/channel/UC1FFZKRs-K7lFQ92R883xvg">Voir les autres cours sur YouTube ↗</a></p>
     </div>
@@ -252,16 +344,19 @@
 <script>
   const dialog = document.querySelector("dialog");
   const player = dialog.querySelector(".player");
-  for (const button of document.querySelectorAll("[data-video]")) {
-    button.addEventListener("click", () => {
-      const id = button.dataset.video;
-      const card = button.closest("article");
-      const title = card.querySelector("h3").textContent;
-      const link = card.querySelector("a");
+  for (const trigger of document.querySelectorAll("[data-video]")) {
+    trigger.addEventListener("click", (event) => {
+      const catalogLink = trigger.matches("a");
+      const card = trigger.closest("article");
+      const link = catalogLink ? trigger : card.querySelector("a");
       if (location.protocol === "file:") {
-        window.location.assign(link.href);
+        if (!catalogLink) window.location.assign(link.href);
         return;
       }
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const id = trigger.dataset.video;
+      const title = catalogLink ? trigger.querySelector(".video-title").textContent : card.querySelector("h3").textContent;
       const frame = document.createElement("iframe");
       frame.title = title;
       frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
