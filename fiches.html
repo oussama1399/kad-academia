@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b1035">
+  <meta name="description" content="Fiches de révision, exercices, animations et corrigés pour les filières du bac marocain.">
+  <title>Fiches et exercices | Kad Academia</title>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="fiches.css">
+  <script src="fiches.js" defer></script>
+</head>
+<body>
+<a class="skip btn btn-solid" href="#contenu">Aller au contenu</a>
+<header class="dark">
+  <nav class="wrap nav nav-resource" aria-label="Navigation principale">
+    <a class="brand" href="index.html"><span class="mark"><img src="logo-kad-academia.jpg" width="36" height="36" alt=""></span><span>Kad <b>Academia</b></span></a>
+    <ul><li><a href="index.html#cours">Les cours</a></li><li><a href="index.html#videos">Vidéos</a></li><li><a aria-current="page" href="fiches.html">Fiches et exercices</a></li><li><a class="btn btn-outline" href="index.html#contact">Contact</a></li></ul>
+  </nav>
+</header>
+<main id="contenu">
+  <section class="resource-header" aria-labelledby="resource-title"><div class="wrap">
+    <p class="eyebrow">Le carnet Kad Academia</p>
+    <h1 id="resource-title">Fiches et exercices</h1>
+    <p class="intro">Comprends ce qui change en regardant la notion bouger. Retrouve les fiches complètes, les exercices des publications et leurs corrigés. Des animations interactives accompagnent les exercices signalés.</p>
+  </div></section>
+  <section class="wrap resource-content" aria-label="Catalogue des fiches">
+    <form class="resource-toolbar" id="resource-filter" role="search" hidden>
+      <label>Filière<select id="resource-track"><option value="">Toutes les filières</option><option value="pc">2e bac Sciences physiques</option><option value="sm-a">2e bac Sciences maths A</option><option value="sm-b">2e bac Sciences maths B</option></select></label>
+      <label>Matière<select id="resource-subject"><option value="">Toutes les matières</option><option value="maths">Mathématiques</option><option value="physique">Physique</option><option value="informatique">Informatique</option></select></label>
+      <label>Chapitre ou notion<input id="resource-query" type="search" placeholder="Ex. : énergie cinétique" maxlength="100"></label>
+      <button class="btn" type="reset">Réinitialiser</button>
+    </form>
+    <p class="resource-count" id="resource-count" role="status" hidden></p>
+    <p id="resource-empty" hidden>Aucune fiche ne correspond. Essaie une autre recherche ou réinitialise les filtres.</p>
+
+    <!-- Pour chaque nouveau chapitre : ajouter ici un article data-track, data-subject, data-chapter, id unique. -->
+    <article class="resource-sheet" id="travail-energies" data-track="pc sm-a sm-b" data-subject="physique" data-chapter="travail et énergies, oscillations, ressort, pendule">
+      <p class="eyebrow">Physique · Mécanique · 2e bac PC / SM A et B</p>
+      <h2>Travail et énergies</h2>
+      <p>Dans un référentiel terrestre supposé galiléen, on étudie un solide en translation ou un point matériel. Les travaux et les énergies s’expriment en joules (J).</p>
+      <h3>Résumé du cours</h3>
+      <ol class="fiches-list">
+        <li><strong>Travail d’une force constante :</strong> W<sub>A→B</sub> = F × AB × cos α, où α est l’angle entre la force et le déplacement. Il est moteur s’il est positif, résistant s’il est négatif et nul si la force est perpendiculaire au déplacement. Pour le poids, W<sub>A→B</sub>(P) = mg(z<sub>A</sub> − z<sub>B</sub>), l’axe vertical étant orienté vers le haut.</li>
+        <li><strong>Énergie cinétique :</strong> E<sub>c</sub> = ½mv² (m en kg, v en m/s). Le théorème de l’énergie cinétique donne E<sub>c</sub>(B) − E<sub>c</sub>(A) = ΣW<sub>A→B</sub> : il faut compter le travail de toutes les forces exercées sur le solide.</li>
+        <li><strong>Énergies potentielles :</strong> E<sub>pp</sub> = mgz avec une origine de l’altitude choisie ; E<sub>pe</sub> = ½kx² pour un ressort idéal, avec k en N/m et x l’allongement algébrique depuis sa longueur à vide. Le travail de chaque force conservative vaut l’opposé de la variation de l’énergie potentielle correspondante.</li>
+        <li><strong>Énergie mécanique :</strong> E<sub>m</sub> = E<sub>c</sub> + ΣE<sub>p</sub>. Sa variation égale la somme des travaux des forces dont l’effet n’est pas compté dans les énergies potentielles. Si cette somme est nulle, E<sub>m</sub> se conserve ; des frottements résistants peuvent la diminuer.</li>
+      </ol>
+      <p class="method"><strong>Réflexe :</strong> choisis le système et les deux positions, fixe les zéros des énergies potentielles, puis liste les forces. Si la somme des travaux restants est nulle, écris E<sub>m</sub>(A) = E<sub>m</sub>(B). La formule F × AB × cos α ne s’applique pas directement à la force variable du ressort.</p>
+      <h3>Exercices et corrigés</h3>
+      <div class="resource-practice">
+        <section aria-labelledby="ressort-title">
+          <h4 id="ressort-title">A. Solide–ressort horizontal</h4>
+          <p>Un solide de 0,50 kg est attaché à un ressort de raideur 50 N/m. On l’écarte de 0,10 m de l’équilibre et on le lâche sans vitesse. Sans frottement, calcule sa vitesse au premier passage par l’équilibre et le travail de la force du ressort sur ce trajet.</p>
+          <figure class="physics-sim" data-sim="spring">
+            <svg viewBox="0 0 328 152" role="img" aria-label="Ressort horizontal fixé à gauche, bloc écarté à droite de la position d’équilibre">
+              <path d="M30 41v70m-9-57 9-8m-9 22 9-8m-9 22 9-8m-9 22 9-8 M30 107h280" fill="none" stroke="#5e536e" stroke-width="2"/>
+              <path d="M192 38v73" stroke="#9584a6" stroke-dasharray="4 4"/><text x="192" y="132" text-anchor="middle" font-size="12">x = 0</text>
+              <polyline data-coil points="30,75 45,75 56,64 67,86 78,64 89,86 100,64 111,86 122,64 133,86 144,64 155,86 166,64 177,86 188,64 199,86 210,64 221,86 232,64 243,75" fill="none" stroke="#603583" stroke-width="2.5" stroke-linejoin="round"/>
+              <rect data-block x="243" y="56" width="38" height="38" rx="5" fill="#ffe18a" stroke="#744221" stroke-width="2"/>
+            </svg>
+            <figcaption>Oscillation idéale : aux extrémités, vitesse nulle ; à l’équilibre, vitesse maximale.</figcaption>
+            <div class="sim-bars" hidden><label>Énergie potentielle <progress class="potential" max="1" value="1" aria-label="Énergie potentielle en proportion du total"></progress></label><label>Énergie cinétique <progress class="kinetic" max="1" value="0" aria-label="Énergie cinétique en proportion du total"></progress></label></div>
+            <div class="sim-controls" hidden><button class="btn" type="button" data-play>Lire</button><button class="btn" type="button" data-reset>Recommencer</button></div>
+          </figure>
+          <details><summary>Afficher le corrigé du ressort</summary>
+            <p>Le poids et la réaction du support ne travaillent pas sur le déplacement horizontal, et les frottements sont négligés. L’énergie mécanique E<sub>c</sub> + E<sub>pe</sub> se conserve.</p>
+            <p>Au départ, E<sub>c</sub> = 0 et E<sub>pe</sub> = ½ × 50 × 0,10² = 0,25 J. À l’équilibre x = 0, donc E<sub>pe</sub> = 0 et E<sub>c</sub> = 0,25 J.</p>
+            <p><strong>v = √(2 × 0,25 / 0,50) = 1,0 m/s.</strong> Le ressort fournit un travail moteur W = −ΔE<sub>pe</sub> = +0,25 J.</p>
+          </details>
+        </section>
+        <section aria-labelledby="pendule-title">
+          <h4 id="pendule-title">B. Pendule simple</h4>
+          <p>Une masse est suspendue à un fil inextensible de 1,0 m. On l’écarte de 60° par rapport à la verticale et on la lâche sans vitesse. Prends g = 10 m/s² et néglige les frottements. Calcule sa vitesse au point bas et justifie le travail de la tension.</p>
+          <figure class="physics-sim" data-sim="pendulum">
+            <svg viewBox="0 0 328 152" role="img" aria-label="Pendule simple écarté de la verticale au-dessus de son point bas">
+              <path d="M142 24h44m-40 0 7-8m7 8 7-8m7 8 7-8m-17 8v94 M86 69a90 90 0 0 0 156 0" fill="none" stroke="#9584a6" stroke-width="2" stroke-dasharray="4 4"/>
+              <line data-string x1="164" y1="24" x2="242" y2="69" stroke="#603583" stroke-width="2.5"/>
+              <circle data-bob cx="242" cy="69" r="10" fill="#ffe18a" stroke="#744221" stroke-width="2"/>
+              <circle cx="164" cy="24" r="3" fill="#603583"/><text x="164" y="139" text-anchor="middle" font-size="12">Point bas</text>
+            </svg>
+            <figcaption>Oscillation idéale : l’énergie potentielle est maximale aux extrémités et l’énergie cinétique au point bas.</figcaption>
+            <div class="sim-bars" hidden><label>Énergie potentielle <progress class="potential" max="1" value="1" aria-label="Énergie potentielle en proportion du total"></progress></label><label>Énergie cinétique <progress class="kinetic" max="1" value="0" aria-label="Énergie cinétique en proportion du total"></progress></label></div>
+            <div class="sim-controls" hidden><button class="btn" type="button" data-play>Lire</button><button class="btn" type="button" data-reset>Recommencer</button></div>
+          </figure>
+          <details><summary>Afficher le corrigé du pendule</summary>
+            <p>La tension pointe selon le fil, alors que le déplacement instantané est tangent à l’arc : le travail de la tension est nul. Sans frottements, E<sub>c</sub> + E<sub>pp</sub> se conserve.</p>
+            <p>En fixant z = 0 au point bas, l’altitude initiale est h = L(1 − cos 60°) = 0,50 m. Donc ½mv² = mgh.</p>
+            <p><strong>v = √(2gh) = √10 ≈ 3,2 m/s.</strong></p>
+          </details>
+        </section>
+      </div>
+    </article>
+  </section>
+</main>
+<footer class="dark"><div class="wrap"><p><a href="index.html">Retour à Kad Academia</a></p></div></footer>
+</body>
+</html>
