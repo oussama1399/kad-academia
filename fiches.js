@@ -18,9 +18,11 @@
         (!subject.value || sheet.dataset.subject === subject.value) && words.every((word) => name.includes(word)));
       shown += Number(!sheet.hidden);
     }
+    document.querySelectorAll(".subject-group").forEach(group => { group.hidden = !Array.from(group.querySelectorAll(".chapter-card")).some(card => !card.hidden); });
     empty.hidden = shown > 0;
     count.textContent = shown + (shown <= 1 ? " fiche" : " fiches");
   }
+  if (filter) {
   filter.hidden = false;
   count.hidden = false;
   filter.addEventListener("input", apply);
@@ -36,6 +38,10 @@
     }
   });
   apply();
+  // Les anciens liens des publications directes restent valides.
+  const legacy = sheets.find(sheet => "#" + sheet.id === location.hash && sheet.classList.contains("chapter-card"));
+  if (legacy) location.replace(legacy.querySelector(".chapter-open").href);
+  }
 
   const { PI, cos, sin } = Math;
   const thetaMax = PI / 3;
@@ -123,3 +129,35 @@
     redraw();
   }
 })();
+
+for (const figure of document.querySelectorAll('[data-interactive]')) {
+  const input = figure.querySelector('input');
+  const output = figure.querySelector('output');
+  const value = figure.querySelector('[data-value]');
+  function update() {
+    const n = Number(input.value);
+    if (figure.dataset.interactive === 'tvi') {
+      output.value = n.toFixed(2).replace('.', ',');
+      value.textContent = (n ** 3 - n - 1).toFixed(2).replace('.', ',');
+    } else if (figure.dataset.interactive === 'complex') {
+      const theta = n * Math.PI / 180;
+      const re = Math.cos(theta) - Math.sin(theta);
+      const im = Math.sin(theta) + Math.cos(theta);
+      output.value = n + '°';
+      value.textContent = `${re.toFixed(2).replace('.', ',')} ${im < 0 ? '−' : '+'} ${Math.abs(im).toFixed(2).replace('.', ',')}i`;
+      const x = 120 + 60 * re, y = 120 - 60 * im;
+      figure.querySelector('[data-vector]').setAttribute('x2', x);
+      figure.querySelector('[data-vector]').setAttribute('y2', y);
+      figure.querySelector('[data-point]').setAttribute('cx', x);
+      figure.querySelector('[data-point]').setAttribute('cy', y);
+    } else {
+      const fraction = 1 - Math.exp(-n);
+      output.value = n.toFixed(1).replace('.', ',');
+      value.textContent = (10 * fraction).toFixed(2).replace('.', ',') + ' V';
+      figure.querySelector('[data-energy]').textContent = (100 * fraction ** 2).toFixed(1).replace('.', ',') + ' %';
+      figure.querySelector('progress').value = fraction * 100;
+    }
+  }
+  input.addEventListener('input', update);
+  update();
+}

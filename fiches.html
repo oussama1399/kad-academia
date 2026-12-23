@@ -1,235 +1,37 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1b1035">
-  <meta name="description" content="Fiches de révision, exercices, animations et corrigés pour les filières du bac marocain.">
-  <title>Fiches et exercices | Kad Academia</title>
-  <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="fiches.css">
-  <script src="fiches.js" defer></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#1b1035" name="theme-color"/>
+<meta content="Fiches de révision, exercices, animations et corrigés pour les filières du bac marocain." name="description"/>
+<title>Bibliothèque | Kad Academia</title>
+<link href="site.css" rel="stylesheet"/>
+<link href="fiches.css" rel="stylesheet"/>
+<script defer="" src="fiches.js"></script>
 </head>
 <body>
 <a class="skip btn btn-solid" href="#contenu">Aller au contenu</a>
 <header class="dark">
-  <nav class="wrap nav nav-resource" aria-label="Navigation principale">
-    <a class="brand" href="index.html"><span class="mark"><img src="logo-kad-academia.jpg" width="36" height="36" alt=""></span><span>Kad <b>Academia</b></span></a>
-    <ul><li><a href="index.html#cours">Les cours</a></li><li><a href="index.html#videos">Vidéos</a></li><li><a aria-current="page" href="fiches.html">Fiches et exercices</a></li><li><a class="btn btn-outline" href="index.html#contact">Contact</a></li></ul>
-  </nav>
+<nav aria-label="Navigation principale" class="wrap nav nav-resource">
+<a class="brand" href="index.html"><span class="mark"><img alt="" height="36" src="logo-kad-academia.jpg" width="36"/></span><span>Kad <b>Academia</b></span></a>
+<ul><li><a href="index.html#cours">Les cours</a></li><li><a href="index.html#videos">Vidéos</a></li><li><a aria-current="page" href="fiches.html">Fiches et exercices</a></li><li><a class="btn btn-outline" href="index.html#contact">Contact</a></li></ul>
+</nav>
 </header>
 <main id="contenu">
-  <section class="resource-header" aria-labelledby="resource-title"><div class="wrap">
-    <p class="eyebrow">Le carnet Kad Academia</p>
-    <h1 id="resource-title">Fiches et exercices</h1>
-    <p class="intro">Comprends ce qui change en regardant la notion bouger. Retrouve les fiches complètes, les exercices des publications et leurs corrigés. Des animations interactives accompagnent les exercices signalés.</p>
-  </div></section>
-  <section class="wrap resource-content" aria-label="Catalogue des fiches">
-    <form class="resource-toolbar" id="resource-filter" role="search" hidden>
-      <label>Filière<select id="resource-track"><option value="">Toutes les filières</option><option value="pc">2e bac Sciences physiques</option><option value="sm-a">2e bac Sciences maths A</option><option value="sm-b">2e bac Sciences maths B</option></select></label>
-      <label>Matière<select id="resource-subject"><option value="">Toutes les matières</option><option value="maths">Mathématiques</option><option value="physique">Physique</option><option value="informatique">Informatique</option></select></label>
-      <label>Chapitre ou notion<input id="resource-query" type="search" placeholder="Ex. : énergie cinétique" maxlength="100"></label>
-      <button class="btn" type="reset">Réinitialiser</button>
-    </form>
-    <p class="resource-count" id="resource-count" role="status" hidden></p>
-    <p id="resource-empty" hidden>Aucune fiche ne correspond. Essaie une autre recherche ou réinitialise les filtres.</p>
-
-    <!-- Pour chaque nouveau chapitre : ajouter ici un article data-track, data-subject, data-chapter, id unique. -->
-    <article class="resource-sheet" id="limites-continuite" data-track="sm-a sm-b" data-subject="maths" data-chapter="limites et continuité, prolongement, théorème des valeurs intermédiaires, fonction réciproque, racine">
-      <p class="eyebrow">Mathématiques · Analyse · 2e bac Sciences maths A et B</p>
-      <h2>Limites et continuité</h2>
-      <p>Une limite décrit le comportement de la fonction près d’un point ; elle ne dépend pas de la valeur de la fonction au point lui-même. Commence toujours par déterminer le domaine et le côté d’approche.</p>
-      <h3>Résumé du cours</h3>
-      <ol class="fiches-list">
-        <li><strong>Limites à gauche et à droite.</strong> Si les deux côtés du domaine approchent a, la limite en a existe si les limites à gauche et à droite coïncident. À une extrémité du domaine, on n’étudie que le côté accessible. Pour une limite infinie d’un quotient, analyse les signes avant de conclure.</li>
-        <li><strong>Formes indéterminées.</strong> Les formes 0/0, ∞/∞, ∞ − ∞ et 0 × ∞ ne donnent pas la limite. Simplifie l’expression sur un voisinage où elle est définie : factorise, divise par le terme dominant, rationalise ou utilise un encadrement. Pour deux radicaux, (√A − √B)(√A + √B) = A − B là où A et B sont positifs ou nuls.</li>
-        <li><strong>Continuité et prolongement.</strong> En a, f est continue si elle y est définie et si sa limite y vaut f(a). Si f n’est pas définie en a mais admet une limite finie ℓ, poser f̃(a) = ℓ et f̃(x) = f(x) ailleurs donne le seul prolongement continu en ce point.</li>
-        <li><strong>Théorème des valeurs intermédiaires.</strong> Si f est continue sur [a,b], elle prend toute valeur comprise entre f(a) et f(b). Si f(a) et f(b) sont de signes opposés, l’équation f(x) = 0 admet une solution dans ]a,b[. Pour en garantir l’unicité, on peut établir que f est strictement monotone. Une dichotomie permet ensuite de resserrer l’encadrement.</li>
-        <li><strong>Fonction réciproque.</strong> Une fonction continue et strictement monotone sur un intervalle I est bijective de I vers son image f(I). Sa réciproque est continue, de même sens de variation, et vérifie f⁻¹(y) = x si et seulement si y = f(x). Aux bords, détermine l’image à partir des valeurs atteintes et des limites.</li>
-      </ol>
-      <div class="lesson-diagrams" aria-label="Schémas du chapitre">
-<figure class="lesson-diagram">
-  <svg viewBox="0 0 420 220" role="img" aria-label="Deux branches rejoignent le point ouvert (1, 2) et un point plein est situé à (1, 3)."><path class="d-axis" d="M44 18v163h354 M40 24l4-6 4 6 M392 177l6 4-6 4"/>
-  <path class="d-guide" d="M44 106h154v75 M44 58h154"/>
-  <path class="d-line" d="M61 161L188 110M208 102l148-59"/>
-  <path class="d-line" d="M128 134l25-10m-6-1 6 1-4 5 M269 78l-25 10m6 1-6-1 4-5"/>
-  <circle class="d-hole" cx="198" cy="106" r="6"/>
-  <circle class="d-dot" cx="198" cy="58" r="5"/>
-  <text x="24" y="111">2</text><text x="24" y="63">3</text>
-  <text x="198" y="202" text-anchor="middle">1</text><text x="381" y="203">x</text>
-  <text x="222" y="56">f(1) = 3</text><text x="222" y="130">limite = 2</text></svg>
-  <figcaption><strong>Valeur et limite.</strong> Les deux côtés tendent vers 2, même si f(1) vaut 3.</figcaption>
-</figure><figure class="lesson-diagram">
-  <svg viewBox="0 0 420 220" role="img" aria-label="Une courbe continue et strictement croissante traverse une fois la droite horizontale y égale k entre a et b."><path class="d-axis" d="M44 18v163h354 M40 24l4-6 4 6 M392 177l6 4-6 4"/>
-  <path class="d-guide" d="M44 108h343 M99 154v27 M214 108v73 M344 52v129"/>
-  <path class="d-line" d="M99 154C147 146 178 131 214 108S298 63 344 52"/>
-  <circle class="d-dot" cx="99" cy="154" r="5"/><circle class="d-dot" cx="214" cy="108" r="5"/><circle class="d-dot" cx="344" cy="52" r="5"/>
-  <text x="28" y="111">k</text><text x="99" y="202" text-anchor="middle">a</text>
-  <text x="214" y="202" text-anchor="middle">c</text><text x="344" y="202" text-anchor="middle">b</text>
-  <text x="107" y="172">f(a)</text><text x="351" y="50">f(b)</text></svg>
-  <figcaption><strong>TVI.</strong> La continuité assure un passage par k. Ici, la stricte croissance rend ce passage unique.</figcaption>
-</figure><figure class="lesson-diagram">
-  <svg viewBox="0 0 420 220" role="img" aria-label="Les graphes de y égale 2x et y égale x sur 2, avec des axes de même échelle, sont symétriques par rapport à y égale x. Les points (1,2) et (2,1) se correspondent."><path class="d-axis" d="M120 16v165h200 M116 22l4-6 4 6 M314 177l6 4-6 4"/>
-  <path class="d-guide" d="M120 181l151-151 M162 97h42v42h-42z"/>
-  <path class="d-line" d="M120 181l77-154"/>
-  <path class="d-alt" d="M120 181l168-84"/>
-  <circle class="d-dot" cx="162" cy="97" r="5"/><circle class="d-dot-alt" cx="204" cy="139" r="5"/>
-  <text x="75" y="75">f(x)=2x</text><text x="220" y="34">y=x</text>
-  <text x="211" y="158">f⁻¹(x)=x/2</text>
-  <text x="162" y="202" text-anchor="middle">1</text><text x="204" y="202" text-anchor="middle">2</text>
-  <text x="101" y="143">1</text><text x="101" y="101">2</text></svg>
-  <figcaption><strong>Réciproque.</strong> La réflexion par rapport à y = x échange les coordonnées : (1, 2) devient (2, 1).</figcaption>
-</figure>
-      </div>
-      <p class="method"><strong>Réflexe :</strong> sépare « calculer la limite », « établir l’existence d’une solution » et « démontrer son unicité ». Chacune de ces tâches demande une justification différente.</p>
-      <h3>Exercices et corrigés</h3>
-      <div class="resource-practice">
-        <section aria-labelledby="lim-radicaux">
-          <h4 id="lim-radicaux">1. Une limite avec radicaux</h4>
-          <p>Pour 0 &lt; |x| &lt; 1, on pose f(x) = (√(1+x) − √(1−x) − x)/x³. Détermine la limite en 0 sans développement de Taylor, puis donne le prolongement continu en 0.</p>
-          <details><summary>Afficher le corrigé de la limite</summary>
-            <p>Pose S = √(1+x) + √(1−x). Une première multiplication par le conjugué donne √(1+x) − √(1−x) = 2x/S, donc f(x) = (2−S)/(Sx²).</p>
-            <p>Comme S² = 2 + 2√(1−x²), on a (2−S)(2+S) = 2(1−√(1−x²)). Rationalise encore : 1−√(1−x²) = x²/(1+√(1−x²)).</p>
-            <p>Il vient f(x) = 2/[S(2+S)(1+√(1−x²))]. Quand x tend vers 0, S tend vers 2 et le dénominateur tend vers 16, des deux côtés. La limite vaut <strong>1/8</strong> ; c’est la valeur du prolongement en 0.</p>
-          </details>
-        </section>
-        <section aria-labelledby="lim-inverse">
-          <h4 id="lim-inverse">2. Deux limites d’une réciproque</h4>
-          <p>Soit g(x) = x + √x sur [0,+∞[. Prouve que g est une bijection de [0,+∞[ vers [0,+∞[. Pour a ≥ 0, note u(a) = g⁻¹(a). Détermine la limite de u(a)/a² quand a → 0⁺ et de u(a)/a quand a → +∞.</p>
-          <details><summary>Afficher le corrigé de la réciproque</summary>
-            <p>La fonction g est continue et strictement croissante, g(0) = 0 et g(x) → +∞. Ainsi son image est [0,+∞[, par continuité ; la stricte croissance donne l’unicité de chaque antécédent.</p>
-            <p>Écris a = u + √u, avec u = u(a). Pour a &gt; 0, on a u &gt; 0. Comme 0 ≤ √u ≤ a, u tend vers 0 lorsque a → 0⁺. Alors u/a² = 1/(1+√u)² tend vers <strong>1</strong>.</p>
-            <p>Quand a → +∞, u tend vers +∞ : autrement, des valeurs bornées de u donneraient des valeurs bornées de a. Finalement, u/a = 1/(1+1/√u) tend vers <strong>1</strong>.</p>
-          </details>
-        </section>
-      </div>
-    </article>
-    <article class="resource-sheet" id="logarithme-neperien" data-track="pc sm-a sm-b" data-subject="maths" data-chapter="logarithme népérien, ln, limites, dérivée, inéquations">
-      <p class="eyebrow">Mathématiques · Analyse · 2e bac PC et Sciences maths A/B</p><h2>Logarithme népérien</h2>
-      <p>ln est la primitive de x ↦ 1/x sur ]0,+∞[ qui s’annule en 1. Avant chaque calcul, vérifie la positivité de son argument.</p>
-      <h3>Résumé du cours</h3><ol class="fiches-list">
-      <li><strong>Domaine et variations.</strong> ln x est défini pour x &gt; 0, continu et dérivable, avec ln′(x) = 1/x &gt; 0. ln(1) = 0, ln(e) = 1. Il est négatif entre 0 et 1, positif après 1.</li>
-      <li><strong>Calcul littéral.</strong> Pour a,b &gt; 0 : ln(ab)=ln a+ln b ; ln(a/b)=ln a−ln b ; ln(1/a)=−ln a ; ln(a<sup>r</sup>)=r ln a. Exemple : ln(18)−ln(2)=2ln(3). En général ln(a+b) ≠ ln a+ln b.</li>
-      <li><strong>Limites.</strong> ln x tend vers −∞ en 0⁺ et +∞ en +∞. x=0 est une asymptote verticale. Pour r&gt;0, (ln x)/x<sup>r</sup> tend vers 0 en +∞ ; x<sup>r</sup>ln x tend vers 0 en 0⁺. ln x/(x−1) tend vers 1 en 1 ; ln(1+u)/u tend vers 1 en 0.</li>
-      <li><strong>Dérivée.</strong> Pour u dérivable et strictement positive, (ln u)′=u′/u. Exemple f(x)=ln(x²+1), f′(x)=2x/(x²+1) : f décroît jusqu’à 0 puis croît.</li>
-      <li><strong>Équations.</strong> Lorsque u et v sont positifs, ln u=ln v équivaut à u=v et ln u≤ln v équivaut à u≤v. Exemple ln(2x−1)=ln(5) impose x&gt;1/2 puis x=3.</li>
-      <li><strong>Base a.</strong> Pour a&gt;0, a≠1 et x&gt;0, log<sub>a</sub>(x)=ln x/ln a. Dérivée : 1/(x ln a). Croissante si a&gt;1 ; décroissante si a&lt;1. La base 10 donne le logarithme décimal.</li></ol>
-      <figure class="lesson-diagram"><svg viewBox="0 0 420 240" role="img" aria-label="Courbe croissante de ln et asymptote verticale x égale zéro."><path class="d-axis" d="M55 15v205 M38 116h365 M399 112l6 4-6 4"/><polyline class="d-line" fill="none" points="60.0,209.9 63.2,190.1 66.5,177.0 69.8,167.2 73.1,159.4 76.4,152.9 79.7,147.3 82.9,142.4 86.2,138.1 89.5,134.2 92.8,130.6 96.1,127.4 99.3,124.4 102.6,121.6 105.9,119.0 109.2,116.6 112.5,114.3 115.8,112.1 119.0,110.1 122.3,108.1 125.6,106.3 128.9,104.5 132.2,102.8 135.5,101.2 138.8,99.6 142.0,98.1 145.3,96.7 148.6,95.3 151.9,93.9 155.2,92.6 158.4,91.4 161.7,90.1 165.0,89.0 168.3,87.8 171.6,86.7 174.9,85.6 178.1,84.6 181.4,83.5 184.7,82.5 188.0,81.6 191.3,80.6 194.6,79.7 197.8,78.8 201.1,77.9 204.4,77.0 207.7,76.2 211.0,75.3 214.3,74.5 217.6,73.7 220.8,73.0 224.1,72.2 227.4,71.4 230.7,70.7 234.0,70.0 237.3,69.3 240.5,68.6 243.8,67.9 247.1,67.2 250.4,66.6 253.7,65.9 256.9,65.3 260.2,64.6 263.5,64.0 266.8,63.4 270.1,62.8 273.4,62.2 276.6,61.6 279.9,61.1 283.2,60.5 286.5,59.9 289.8,59.4 293.1,58.9 296.3,58.3 299.6,57.8 302.9,57.3 306.2,56.8 309.5,56.3 312.8,55.8 316.1,55.3 319.3,54.8 322.6,54.3 325.9,53.8 329.2,53.3 332.5,52.9 335.8,52.4 339.0,52.0 342.3,51.5 345.6,51.1 348.9,50.6 352.2,50.2 355.4,49.8 358.7,49.4 362.0,48.9 365.3,48.5 368.6,48.1 371.9,47.7 375.2,47.3 378.4,46.9 381.7,46.5 385.0,46.1"/><path class="d-guide" d="M55 77h149.5v39"/><circle class="d-dot" cx="110" cy="116" r="5"/><circle class="d-dot-alt" cx="204.5" cy="77" r="5"/><text x="110" y="137" text-anchor="middle">1</text><text x="204" y="137" text-anchor="middle">e</text><text x="40" y="80">1</text><text x="42" y="136">0</text><text x="280" y="40">y = ln x</text><text x="383" y="136">x</text></svg><figcaption>La courbe coupe l’axe horizontal à x=1 et croît sur ]0,+∞[.</figcaption></figure>
-      <p class="method"><strong>Exemple :</strong> ln(1+3x)/x = 3 × ln(1+3x)/(3x) près de 0 pour x≠0. La limite vaut 3.</p>
-      <h3>Exercices du carrousel et corrigés</h3><div class="resource-practice">
-      <section><h4>Exercice 1 · Domaine et inéquation</h4><p>Soit f(x)=ln((x+3)/(x−2)). a) Détermine son domaine de définition. b) Résous f(x) ≥ ln(2).</p><details><summary>Afficher le corrigé</summary><p>Le quotient doit être strictement positif : les facteurs ont le même signe si x&lt;−3 ou x&gt;2. D=]−∞,−3[ ∪ ]2,+∞[. Sur D, par croissance de ln, l’inéquation équivaut à (7−x)/(x−2)≥0. Le tableau des signes donne ]2,7], inclus dans D. <strong>S=]2,7].</strong></p></details></section>
-      <section><h4>Exercice 2 · Limite</h4><p>Calcule la limite en 0 de [ln(1+2x)−2ln(1+x)]/x².</p><details><summary>Afficher le corrigé</summary><p>Près de 0 les arguments sont positifs. Réunir les logarithmes donne ln((1+2x)/(1+x)²)=ln(1−x²/(1+x)²). Posons u=−x²/(1+x)², qui tend vers 0. Pour x≠0, le quotient vaut [ln(1+u)/u] × [−1/(1+x)²]. Les facteurs tendent vers 1 et −1. <strong>Limite=−1.</strong></p></details></section>
-      <section><h4>Exercice 3 · Étude de fonction</h4><p>Soit h(x)=ln x−1+1/x, pour x&gt;0. a) Étudie les variations de h. b) Démontre que 1−1/x ≤ ln x ≤ x−1.</p><details><summary>Afficher le corrigé</summary><p>h′(x)=(x−1)/x². h décroît sur ]0,1], croît sur [1,+∞[, avec minimum h(1)=0. Aux deux bornes h tend vers +∞ (en 0⁺, écrire h=(x ln x−x+1)/x). Ainsi h(x)≥0, donc ln x≥1−1/x. Appliquer cette inégalité à 1/x&gt;0 donne ln(1/x)≥1−x, donc ln x≤x−1. Égalité uniquement pour x=1.</p></details></section></div>
-      <p>Repères : <a href="https://www.alloschool.com/element/131473">Sciences maths A/B</a> ; <a href="https://www.alloschool.com/element/122866">Sciences physiques</a>. Exercices originaux.</p>
-    </article>
-    <article class="resource-sheet" id="travail-energies" data-track="pc sm-a sm-b" data-subject="physique" data-chapter="travail et énergies, oscillations, ressort, pendule">
-      <p class="eyebrow">Physique · Mécanique · 2e bac PC / SM A et B</p>
-      <h2>Travail et énergies</h2>
-      <p>Dans un référentiel terrestre supposé galiléen, on étudie un solide en translation ou un point matériel. Les travaux et les énergies s’expriment en joules (J).</p>
-      <h3>Résumé du cours</h3>
-      <ol class="fiches-list">
-        <li><strong>Travail d’une force constante :</strong> W<sub>A→B</sub> = F × AB × cos α, où α est l’angle entre la force et le déplacement. Il est moteur s’il est positif, résistant s’il est négatif et nul si la force est perpendiculaire au déplacement. Pour le poids, W<sub>A→B</sub>(P) = mg(z<sub>A</sub> − z<sub>B</sub>), l’axe vertical étant orienté vers le haut.</li>
-        <li><strong>Énergie cinétique :</strong> E<sub>c</sub> = ½mv² (m en kg, v en m/s). Le théorème de l’énergie cinétique donne E<sub>c</sub>(B) − E<sub>c</sub>(A) = ΣW<sub>A→B</sub> : il faut compter le travail de toutes les forces exercées sur le solide.</li>
-        <li><strong>Énergies potentielles :</strong> E<sub>pp</sub> = mgz avec une origine de l’altitude choisie ; E<sub>pe</sub> = ½kx² pour un ressort idéal, avec k en N/m et x l’allongement algébrique depuis sa longueur à vide. Le travail de chaque force conservative vaut l’opposé de la variation de l’énergie potentielle correspondante.</li>
-        <li><strong>Énergie mécanique :</strong> E<sub>m</sub> = E<sub>c</sub> + ΣE<sub>p</sub>. Sa variation égale la somme des travaux des forces dont l’effet n’est pas compté dans les énergies potentielles. Si cette somme est nulle, E<sub>m</sub> se conserve ; des frottements résistants peuvent la diminuer.</li>
-      </ol>
-      <div class="lesson-diagrams" aria-label="Schémas du chapitre">
-<figure class="lesson-diagram">
-  <svg viewBox="0 0 420 220" role="img" aria-label="Déplacement vers la droite. Une force dans le même sens produit un travail positif, une force verticale produit un travail nul, une force opposée produit un travail négatif."><text x="210" y="26" text-anchor="middle">Déplacement AB vers la droite</text>
-  <path class="d-guide" d="M17 119h386"/>
-  <path class="d-line" d="M43 112h57m-8-7 8 7-8 7 M210 112V57m-7 8 7-8 7 8 M370 112h-57m8-7-8 7 8 7"/>
-  <circle class="d-dot" cx="43" cy="112" r="4"/><circle class="d-dot" cx="210" cy="112" r="4"/><circle class="d-dot" cx="370" cy="112" r="4"/>
-  <text x="70" y="148" text-anchor="middle">α = 0°</text><text x="210" y="148" text-anchor="middle">α = 90°</text><text x="350" y="148" text-anchor="middle">α = 180°</text>
-  <text x="70" y="173" text-anchor="middle">W &gt; 0</text><text x="210" y="173" text-anchor="middle">W = 0</text><text x="350" y="173" text-anchor="middle">W &lt; 0</text>
-  <text x="70" y="198" text-anchor="middle">Moteur</text><text x="210" y="198" text-anchor="middle">Nul</text><text x="350" y="198" text-anchor="middle">Résistant</text></svg>
-  <figcaption><strong>Signe du travail.</strong> C’est la composante de la force le long du déplacement qui compte.</figcaption>
-</figure><figure class="lesson-diagram">
-  <svg viewBox="0 0 420 220" role="img" aria-label="Deux barres de même hauteur : à une extrémité du ressort, seule l’énergie potentielle vaut 0,25 joule ; à l’équilibre, seule l’énergie cinétique vaut 0,25 joule."><path class="d-axis" d="M52 32v126h320"/>
-  <path class="d-guide" d="M52 56h320"/>
-  <text x="44" y="60" text-anchor="end">0,25 J</text>
-  <rect x="102" y="56" width="45" height="102" rx="5" class="d-dot"/><rect x="270" y="56" width="45" height="102" rx="5" class="d-dot-alt"/>
-  <text class="d-bar-label" x="124" y="110" text-anchor="middle">Epe</text><text class="d-bar-label" x="292" y="110" text-anchor="middle">Ec</text>
-  <text x="124" y="184" text-anchor="middle">Extrémité</text><text x="292" y="184" text-anchor="middle">Équilibre</text>
-  <text x="124" y="204" text-anchor="middle">v = 0</text><text x="292" y="204" text-anchor="middle">x = 0</text></svg>
-  <figcaption><strong>Même énergie totale.</strong> Pour le ressort idéal de l’exercice A, l’énergie potentielle et l’énergie cinétique s’échangent sans perte.</figcaption>
-</figure>
-      </div>
-      <p class="method"><strong>Réflexe :</strong> choisis le système et les deux positions, fixe les zéros des énergies potentielles, puis liste les forces. Si la somme des travaux restants est nulle, écris E<sub>m</sub>(A) = E<sub>m</sub>(B). La formule F × AB × cos α ne s’applique pas directement à la force variable du ressort.</p>
-      <h3>Exercices et corrigés</h3>
-      <div class="resource-practice">
-        <section aria-labelledby="ressort-title">
-          <h4 id="ressort-title">A. Solide–ressort horizontal</h4>
-          <p>Un solide de 0,50 kg est attaché à un ressort de raideur 50 N/m. On l’écarte de 0,10 m de l’équilibre et on le lâche sans vitesse. Sans frottement, calcule sa vitesse au premier passage par l’équilibre et le travail de la force du ressort sur ce trajet.</p>
-          <figure class="physics-sim" data-sim="spring">
-            <svg viewBox="0 0 328 152" role="img" aria-label="Ressort horizontal fixé à gauche, bloc écarté à droite de la position d’équilibre">
-              <path d="M30 41v70m-9-57 9-8m-9 22 9-8m-9 22 9-8m-9 22 9-8 M30 107h280" fill="none" stroke="#5e536e" stroke-width="2"/>
-              <path d="M192 38v73" stroke="#9584a6" stroke-dasharray="4 4"/><text x="192" y="132" text-anchor="middle" font-size="12">x = 0</text>
-              <polyline data-coil points="30,75 45,75 56,64 67,86 78,64 89,86 100,64 111,86 122,64 133,86 144,64 155,86 166,64 177,86 188,64 199,86 210,64 221,86 232,64 243,75" fill="none" stroke="#603583" stroke-width="2.5" stroke-linejoin="round"/>
-              <rect data-block x="243" y="56" width="38" height="38" rx="5" fill="#ffe18a" stroke="#744221" stroke-width="2"/>
-            </svg>
-            <figcaption>Oscillation idéale : aux extrémités, vitesse nulle ; à l’équilibre, vitesse maximale.</figcaption>
-            <div class="sim-bars" hidden><label>Énergie potentielle <progress class="potential" max="1" value="1" aria-label="Énergie potentielle en proportion du total"></progress></label><label>Énergie cinétique <progress class="kinetic" max="1" value="0" aria-label="Énergie cinétique en proportion du total"></progress></label></div>
-            <div class="sim-controls" hidden><button class="btn" type="button" data-play>Lire</button><button class="btn" type="button" data-reset>Recommencer</button></div>
-          </figure>
-          <details><summary>Afficher le corrigé du ressort</summary>
-            <p>Le poids et la réaction du support ne travaillent pas sur le déplacement horizontal, et les frottements sont négligés. L’énergie mécanique E<sub>c</sub> + E<sub>pe</sub> se conserve.</p>
-            <p>Au départ, E<sub>c</sub> = 0 et E<sub>pe</sub> = ½ × 50 × 0,10² = 0,25 J. À l’équilibre x = 0, donc E<sub>pe</sub> = 0 et E<sub>c</sub> = 0,25 J.</p>
-            <p><strong>v = √(2 × 0,25 / 0,50) = 1,0 m/s.</strong> Le ressort fournit un travail moteur W = −ΔE<sub>pe</sub> = +0,25 J.</p>
-          </details>
-        </section>
-        <section aria-labelledby="pendule-title">
-          <h4 id="pendule-title">B. Pendule simple</h4>
-          <p>Une masse est suspendue à un fil inextensible de 1,0 m. On l’écarte de 60° par rapport à la verticale et on la lâche sans vitesse. Prends g = 10 m/s² et néglige les frottements. Calcule sa vitesse au point bas et justifie le travail de la tension.</p>
-          <figure class="physics-sim" data-sim="pendulum">
-            <svg viewBox="0 0 328 152" role="img" aria-label="Pendule simple écarté de la verticale au-dessus de son point bas">
-              <path d="M142 24h44m-40 0 7-8m7 8 7-8m7 8 7-8m-17 8v94 M86 69a90 90 0 0 0 156 0" fill="none" stroke="#9584a6" stroke-width="2" stroke-dasharray="4 4"/>
-              <line data-string x1="164" y1="24" x2="242" y2="69" stroke="#603583" stroke-width="2.5"/>
-              <circle data-bob cx="242" cy="69" r="10" fill="#ffe18a" stroke="#744221" stroke-width="2"/>
-              <circle cx="164" cy="24" r="3" fill="#603583"/><text x="164" y="139" text-anchor="middle" font-size="12">Point bas</text>
-            </svg>
-            <figcaption>Oscillation idéale : l’énergie potentielle est maximale aux extrémités et l’énergie cinétique au point bas.</figcaption>
-            <div class="sim-bars" hidden><label>Énergie potentielle <progress class="potential" max="1" value="1" aria-label="Énergie potentielle en proportion du total"></progress></label><label>Énergie cinétique <progress class="kinetic" max="1" value="0" aria-label="Énergie cinétique en proportion du total"></progress></label></div>
-            <div class="sim-controls" hidden><button class="btn" type="button" data-play>Lire</button><button class="btn" type="button" data-reset>Recommencer</button></div>
-          </figure>
-          <details><summary>Afficher le corrigé du pendule</summary>
-            <p>La tension pointe selon le fil, alors que le déplacement instantané est tangent à l’arc : le travail de la tension est nul. Sans frottements, E<sub>c</sub> + E<sub>pp</sub> se conserve.</p>
-            <p>En fixant z = 0 au point bas, l’altitude initiale est h = L(1 − cos 60°) = 0,50 m. Donc ½mv² = mgh.</p>
-            <p><strong>v = √(2gh) = √10 ≈ 3,2 m/s.</strong></p>
-          </details>
-        </section>
-      </div>
-    </article>
-    <article class="resource-sheet" id="nombres-complexes" data-track="pc sm-a sm-b" data-subject="maths" data-chapter="nombres complexes, module, argument, forme algébrique, exponentielle, équations, rotation">
-      <p class="eyebrow">Mathématiques · 2e bac PC et Sciences maths A/B · BAC 2027</p>
-      <h2>Nombres complexes</h2>
-      <p>Au national de 2025 session normale, les nombres complexes valaient 3,5 points dans les deux sujets NS-22F et NS-24F. Le barème d'une future session peut varier. Voici les outils à maîtriser.</p>
-      <h3>Résumé du cours</h3>
-      <ol class="fiches-list">
-        <li><strong>Le nombre i et la forme algébrique.</strong> Dans ℂ, i² = −1. Tout complexe s'écrit de manière unique z = a + ib, avec a et b réels. Re(z) = a, Im(z) = b et le conjugué z̄ = a − ib. Les puissances de i se répètent par cycles de quatre : 1, i, −1, −i.</li>
-        <li><strong>Calculs.</strong> (a + ib)(c + id) = (ac − bd) + i(ad + bc). Pour diviser par w ≠ 0, multiplie le numérateur et le dénominateur par w̄ ; w · w̄ = |w|². Exemple : (2+i)/(1−i) = (1+3i)/2.</li>
-        <li><strong>Module et argument.</strong> |z| = √(a²+b²). Si z ≠ 0, z = r(cos θ + i sin θ) = re<sup>iθ</sup>, r = |z|, et θ est un argument modulo 2π. Le produit multiplie les modules et additionne les arguments ; le quotient divise les modules et soustrait les arguments. Pour n entier, z<sup>n</sup> = r<sup>n</sup>e<sup>inθ</sup>. Exemple : (1+i)<sup>4</sup> = −4.</li>
-        <li><strong>Équations.</strong> Pour Az² + Bz + C = 0, A ≠ 0, poser Δ = B² − 4AC. Si δ² = Δ, alors z = (−B ± δ)/(2A). Pour des coefficients réels et Δ &lt; 0, on prend δ = i√(−Δ). Exemple : z² − 4z + 13 = 0 donne z = 2 ± 3i.</li>
-        <li><strong>Géométrie.</strong> AB = |b−a| ; le milieu de [AB] a pour affixe (a+b)/2. Pour A ≠ B et C ≠ D, q = (d−c)/(b−a) : q réel non nul indique des directions parallèles, q imaginaire pur non nul indique des directions perpendiculaires. A, B, C sont alignés si (c−a)/(b−a) est réel. Le cercle de centre Ω d'affixe ω et de rayon R &gt; 0 est défini par |z−ω| = R.</li>
-        <li><strong>Transformations.</strong> Translation z′ = z+b ; homothétie z′ = ω+k(z−ω), k réel non nul ; rotation z′ = ω+e<sup>iθ</sup>(z−ω). En SM, une similitude directe z′ = az+b avec a ≠ 0 a pour rapport |a|, angle arg(a) et, si a ≠ 1, centre b/(1−a).</li>
-      </ol>
-      <div class="lesson-diagrams" aria-label="Schémas des nombres complexes">
-        <figure class="lesson-diagram"><svg viewBox="0 0 420 270" role="img" aria-label="Multiplication par i : 1 est envoyé sur i, puis sur moins 1 par deux rotations de 90 degrés."><path class="d-axis" d="M54 135h312 M210 20v230"/><circle class="d-guide" cx="210" cy="135" r="95" fill="none"/><path class="d-line" d="M210 135h95 M210 135V40 M210 135h-95"/><path class="d-alt" d="M305 135A95 95 0 0 0 210 40A95 95 0 0 0 115 135" fill="none"/><circle class="d-dot" cx="305" cy="135" r="5"/><circle class="d-dot" cx="210" cy="40" r="5"/><circle class="d-dot" cx="115" cy="135" r="5"/><text x="316" y="128">1</text><text x="218" y="37">i</text><text x="86" y="128">−1</text><text x="225" y="105">90°</text><text x="140" y="105">90°</text><text x="367" y="154">Re</text><text x="225" y="22">Im</text></svg><figcaption><strong>Multiplier par i.</strong> Deux rotations de 90° autour de l'origine donnent i² = −1.</figcaption></figure>
-        <figure class="lesson-diagram"><svg viewBox="0 0 420 270" role="img" aria-label="Triangle rectangle représentant z égale 3 plus 4i, module 5."><path class="d-axis" d="M85 222h300 M85 18v234"/><path class="d-guide" d="M85 62h120v160"/><path class="d-line" d="M85 222L205 62"/><path class="d-alt" d="M85 222h120V62"/><circle class="d-dot" cx="205" cy="62" r="5"/><text x="220" y="54">M(3,4)</text><text x="140" y="237">3</text><text x="215" y="145">4</text><text x="132" y="130">5</text><text x="366" y="241">Re</text><text x="96" y="25">Im</text></svg><figcaption><strong>Module.</strong> Le théorème de Pythagore donne |3+4i| = 5.</figcaption></figure>
-        <figure class="lesson-diagram"><svg viewBox="0 0 420 250" role="img" aria-label="Un vecteur forme un angle theta avec l'axe réel et possède un module r."><path class="d-axis" d="M65 208h320 M65 22v215"/><path class="d-guide" d="M255 80v128M65 80h190"/><path class="d-line" d="M65 208L255 80"/><path class="d-alt" d="M112 208A47 47 0 0 0 104 182" fill="none"/><circle class="d-dot" cx="255" cy="80" r="5"/><text x="267" y="73">M(z)</text><text x="156" y="125">r</text><text x="111" y="192">θ</text><text x="254" y="229">a</text><text x="46" y="84">b</text><text x="368" y="230">Re</text><text x="77" y="24">Im</text></svg><figcaption><strong>Argument.</strong> L'angle orienté θ est défini modulo 2π ; le module r est la longueur.</figcaption></figure>
-      </div>
-      <h3>Exercices et corrigés</h3>
-      <div class="resource-practice">
-        <section><h4>Exercice 1 · Calcul algébrique</h4><p>Soit z = (1+2i)/(2−i). Détermine sa forme algébrique, son conjugué, son module puis z².</p><details><summary>Afficher le corrigé</summary><p>z = (1+2i)(2+i)/5 = i. Donc z̄ = −i, |z| = 1 et z² = −1.</p></details></section>
-        <section><h4>Exercice 2 · Géométrie</h4><p>A(1+i), B(3+i), C(1+3i). Montre que ABC est rectangle isocèle en A. Détermine le centre et le rayon du cercle circonscrit.</p><details><summary>Afficher le corrigé</summary><p>b−a = 2 et c−a = 2i, leur quotient vaut i et leurs modules sont égaux : le triangle est rectangle isocèle en A. Son centre est le milieu de BC d'affixe (b+c)/2 = 2+2i. Son rayon est |b−c|/2 = √2.</p></details></section>
-        <section><h4>Exercice 3 · Paramètre (SM)</h4><p>Pour θ réel, résoudre z² − 2e<sup>iθ</sup>z + 2e<sup>2iθ</sup> = 0. Montrer que le quotient des solutions est imaginaire pur et |z₁| = |z₂|.</p><details><summary>Afficher le corrigé</summary><p>Poser u = ze<sup>−iθ</sup>. On obtient u²−2u+2=0, donc u=1±i. Les solutions sont z₁=e<sup>iθ</sup>(1+i) et z₂=e<sup>iθ</sup>(1−i). Le quotient z₁/z₂ = i et les deux modules valent √2.</p></details></section>
-        <section><h4>Exercice 4 · Forme exponentielle</h4><p>Soit w=−√3+i. Déterminer sa forme exponentielle, w⁶ et 1/w.</p><details><summary>Afficher le corrigé</summary><p>w=2e<sup>5iπ/6</sup>, donc w⁶=−64 et 1/w=(−√3−i)/4.</p></details></section>
-        <section><h4>Exercice 5 · Équation</h4><p>Résoudre z²−6z+13=0 et déterminer le produit des solutions.</p><details><summary>Afficher le corrigé</summary><p>Δ=−16, z=3±2i. Leur produit vaut 9+4=13.</p></details></section>
-        <section><h4>Exercice 6 · Rotation</h4><p>z=3+2i. R est la rotation de centre ω=1+i et d'angle π/2. Trouver les affixes de R(M) et R(R(M)).</p><details><summary>Afficher le corrigé</summary><p>z′=1+i+i(2+i)=3i. Deux rotations de π/2 donnent une rotation de π : z″=2ω−z=−1.</p></details></section>
-      </div>
-      <p>Références : sujets officiels NS-22F (PC/SVT) et NS-24F (SM), session normale 2025. Les exercices de cette fiche sont originaux.</p>
-    </article>
-  </section>
-</main>
-<footer class="dark"><div class="wrap"><p><a href="index.html">Retour à Kad Academia</a></p></div></footer>
-</body>
-</html>
+<section aria-labelledby="resource-title" class="resource-header"><div class="wrap"><nav aria-label="Fil d’Ariane" class="breadcrumbs"><a href="index.html">Accueil</a><span aria-current="page">Bibliothèque</span></nav>
+<p class="eyebrow">Le carnet Kad Academia · BAC 2027</p>
+<h1 id="resource-title">Bibliothèque</h1>
+<p class="intro">Choisis ta matière et clique sur un chapitre. Chaque cours contient les notions détaillées, des schémas, des exercices corrigés et des questions du national.</p>
+<nav aria-label="Matières" class="lesson-jump"><a href="#maths">Mathématiques</a><a href="#physique">Physique</a></nav></div></section>
+<section aria-label="Catalogue des fiches" class="wrap resource-content">
+<form class="resource-toolbar" hidden="" id="resource-filter" role="search">
+<label>Filière<select id="resource-track"><option value="">Toutes les filières</option><option value="pc">2e bac Sciences physiques</option><option value="sm-a">2e bac Sciences maths A</option><option value="sm-b">2e bac Sciences maths B</option></select></label>
+<label>Matière<select id="resource-subject"><option value="">Toutes les matières</option><option value="maths">Mathématiques</option><option value="physique">Physique</option></select></label>
+<label>Chapitre ou notion<input id="resource-query" maxlength="100" placeholder="Ex. : énergie cinétique" type="search"/></label>
+<button class="btn" type="reset">Réinitialiser</button>
+</form>
+<p class="resource-count" hidden="" id="resource-count" role="status"></p>
+<p hidden="" id="resource-empty">Aucune fiche ne correspond. Essaie une autre recherche ou réinitialise les filtres.</p>
+<section aria-labelledby="title-maths" class="subject-group" id="maths"><p class="eyebrow">Bibliothèque de cours</p><h2 id="title-maths">Mathématiques</h2><div class="chapter-grid"><article class="resource-sheet chapter-card" data-chapter="limites et continuité, prolongement, théorème des valeurs intermédiaires, fonction réciproque, racine" data-subject="maths" data-track="sm-a sm-b" id="limites-continuite"><p class="eyebrow">2e bac · SM</p><h2><a href="cours-limites-continuite.html">Limites et continuité</a></h2><p>Limites et continuité, prolongement, théorème des valeurs intermédiaires, fonction réciproque, racine.</p><div class="chapter-meta"><span>2 exercices corrigés</span><span>Annales</span><span>PDF</span></div><a class="chapter-open" href="cours-limites-continuite.html">Ouvrir le cours →</a></article><article class="resource-sheet chapter-card" data-chapter="logarithme népérien, ln, limites, dérivée, inéquations" data-subject="maths" data-track="pc sm-a sm-b" id="logarithme-neperien"><p class="eyebrow">2e bac · PC + SM</p><h2><a href="cours-logarithme-neperien.html">Logarithme népérien</a></h2><p>Logarithme népérien, ln, limites, dérivée, inéquations.</p><div class="chapter-meta"><span>3 exercices corrigés</span><span>Annales</span></div><a class="chapter-open" href="cours-logarithme-neperien.html">Ouvrir le cours →</a></article><article class="resource-sheet chapter-card" data-chapter="nombres complexes, module, argument, forme algébrique, exponentielle, équations, rotation" data-subject="maths" data-track="pc sm-a sm-b" id="nombres-complexes"><p class="eyebrow">2e bac · PC + SM</p><h2><a href="cours-nombres-complexes.html">Nombres complexes</a></h2><p>Nombres complexes, module, argument, forme algébrique, exponentielle, équations, rotation.</p><div class="chapter-meta"><span>6 exercices corrigés</span><span>Annales</span><span>PDF</span></div><a class="chapter-open" href="cours-nombres-complexes.html">Ouvrir le cours →</a></article></div></section><section aria-labelledby="title-physique" class="subject-group" id="physique"><p class="eyebrow">Bibliothèque de cours</p><h2 id="title-physique">Physique</h2><div class="chapter-grid"><article class="resource-sheet chapter-card" data-chapter="travail et énergies, oscillations, ressort, pendule" data-subject="physique" data-track="pc sm-a sm-b" id="travail-energies"><p class="eyebrow">2e bac · PC + SM</p><h2><a href="cours-travail-energies.html">Travail et énergies</a></h2><p>Travail et énergies, oscillations, ressort, pendule.</p><div class="chapter-meta"><span>2 exercices corrigés</span><span>Annales</span></div><a class="chapter-open" href="cours-travail-energies.html">Ouvrir le cours →</a></article><article class="resource-sheet chapter-card" data-chapter="dipôle RC charge décharge condensateur constante de temps" data-subject="physique" data-track="pc sm-a sm-b" id="dipole-rc"><p class="eyebrow">2e bac · PC + SM</p><h2><a href="cours-dipole-rc.html">Dipôle RC</a></h2><p>Condensateur, charge, décharge, constante de temps et énergie.</p><div class="chapter-meta"><span>2 exercices corrigés</span><span>Annales</span></div><a class="chapter-open" href="cours-dipole-rc.html">Ouvrir le cours →</a></article></div></section><a href="anciennes-fiches.html">Retrouver les anciennes fiches et animations →</a></section></main><footer class="dark"><div class="wrap"><a href="index.html">Retour à Kad Academia</a></div></footer></body></html>

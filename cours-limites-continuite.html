@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#1b1035" name="theme-color"/>
+<meta content="Fiches de révision, exercices, animations et corrigés pour les filières du bac marocain." name="description"/>
+<title>Limites et continuité | Kad Academia</title>
+<link href="site.css" rel="stylesheet"/>
+<link href="fiches.css" rel="stylesheet"/>
+<script defer="" src="fiches.js"></script>
+</head>
+<body>
+<a class="skip btn btn-solid" href="#contenu">Aller au contenu</a>
+<header class="dark">
+<nav aria-label="Navigation principale" class="wrap nav nav-resource">
+<a class="brand" href="index.html"><span class="mark"><img alt="" height="36" src="logo-kad-academia.jpg" width="36"/></span><span>Kad <b>Academia</b></span></a>
+<ul><li><a href="index.html#cours">Les cours</a></li><li><a href="index.html#videos">Vidéos</a></li><li><a aria-current="page" href="fiches.html">Fiches et exercices</a></li><li><a class="btn btn-outline" href="index.html#contact">Contact</a></li></ul>
+</nav>
+</header>
+<main id="contenu"><section class="resource-header"><div class="wrap"><nav aria-label="Fil d’Ariane" class="breadcrumbs"><a href="index.html">Accueil</a><a href="fiches.html">Bibliothèque</a><a href="fiches.html#maths">Mathématiques</a><span aria-current="page">Limites et continuité</span></nav><p class="eyebrow"><a class="back-link" href="fiches.html#maths">← Mathématiques</a> · 2e bac</p><h1>Limites et continuité</h1><p class="intro">Comprendre le cours, s'entraîner, corriger et préparer le national.</p><nav aria-label="Sommaire du chapitre" class="lesson-jump"><a href="#cours-detail">Cours</a><a href="#exercices">Exercices corrigés</a><a href="#annales">Annales</a><a download="" href="ressources/limites-continuite.pdf">Télécharger le PDF ↓</a><a href="#section-4">Comprendre et appliquer les limites</a><a href="#section-5">Asymptotes et rédaction</a></nav></div></section><div class="wrap resource-content"><article class="resource-sheet" data-chapter="limites et continuité, prolongement, théorème des valeurs intermédiaires, fonction réciproque, racine" data-subject="maths" data-track="sm-a sm-b" id="limites-continuite">
+<p class="eyebrow">Mathématiques · Analyse · 2e bac Sciences maths A et B</p>
+<h2>Limites et continuité</h2>
+<p>Une limite décrit le comportement de la fonction près d’un point ; elle ne dépend pas de la valeur de la fonction au point lui-même. Commence toujours par déterminer le domaine et le côté d’approche.</p>
+<h3 id="cours-detail">Cours détaillé : notions essentielles</h3>
+<ol class="fiches-list">
+<li><strong>Limites à gauche et à droite.</strong> Si les deux côtés du domaine approchent a, la limite en a existe si les limites à gauche et à droite coïncident. À une extrémité du domaine, on n’étudie que le côté accessible. Pour une limite infinie d’un quotient, analyse les signes avant de conclure.</li>
+<li><strong>Formes indéterminées.</strong> Les formes 0/0, ∞/∞, ∞ − ∞ et 0 × ∞ ne donnent pas la limite. Simplifie l’expression sur un voisinage où elle est définie : factorise, divise par le terme dominant, rationalise ou utilise un encadrement. Pour deux radicaux, (√A − √B)(√A + √B) = A − B là où A et B sont positifs ou nuls.</li>
+<li><strong>Continuité et prolongement.</strong> En a, f est continue si elle y est définie et si sa limite y vaut f(a). Si f n’est pas définie en a mais admet une limite finie ℓ, poser f̃(a) = ℓ et f̃(x) = f(x) ailleurs donne le seul prolongement continu en ce point.</li>
+<li><strong>Théorème des valeurs intermédiaires.</strong> Si f est continue sur [a,b], elle prend toute valeur comprise entre f(a) et f(b). Si f(a) et f(b) sont de signes opposés, l’équation f(x) = 0 admet une solution dans ]a,b[. Pour en garantir l’unicité, on peut établir que f est strictement monotone. Une dichotomie permet ensuite de resserrer l’encadrement.</li>
+<li><strong>Fonction réciproque.</strong> Une fonction continue et strictement monotone sur un intervalle I est bijective de I vers son image f(I). Sa réciproque est continue, de même sens de variation, et vérifie f⁻¹(y) = x si et seulement si y = f(x). Aux bords, détermine l’image à partir des valeurs atteintes et des limites.</li>
+</ol>
+<h3 id="section-4">Comprendre et appliquer les limites</h3><p>Pour un polynôme à l'infini, le terme de plus haut degré domine ; pour un quotient, compare les degrés et les coefficients dominants. Si numérateur et dénominateur s'annulent au même point, factorise ou utilise une identité remarquable. Exemple : (x²−9)/(x−3)=x+3 pour x≠3, donc la limite en 3 vaut 6.</p><p>La continuité n’implique pas la dérivabilité : |x| est continue en 0, mais présente une pointe. Les fonctions usuelles sont continues sur leur domaine ; sommes, produits et compositions conservent la continuité là où elles sont définies, et les quotients lorsque le dénominateur est non nul.</p><h3 id="section-5">Asymptotes et rédaction</h3><ul class="fiches-list"><li>Verticale x=a si une limite latérale est infinie.</li><li>Horizontale y=L si f(x)→L à l'infini.</li><li>Oblique y=ax+b si f(x)−ax−b→0 ; chercher a=lim f(x)/x puis b=lim(f(x)−ax), lorsqu'elles existent et sont finies.</li><li>Pour le TVI, écrire explicitement l'intervalle fermé, la continuité, les signes aux extrémités et la monotonie si on demande une racine unique.</li></ul><div aria-label="Schémas du chapitre" class="lesson-diagrams">
+<figure class="lesson-diagram">
+<svg aria-label="Deux branches rejoignent le point ouvert (1, 2) et un point plein est situé à (1, 3)." role="img" viewbox="0 0 420 220"><path class="d-axis" d="M44 18v163h354 M40 24l4-6 4 6 M392 177l6 4-6 4"></path>
+<path class="d-guide" d="M44 106h154v75 M44 58h154"></path>
+<path class="d-line" d="M61 161L188 110M208 102l148-59"></path>
+<path class="d-line" d="M128 134l25-10m-6-1 6 1-4 5 M269 78l-25 10m6 1-6-1 4-5"></path>
+<circle class="d-hole" cx="198" cy="106" r="6"></circle>
+<circle class="d-dot" cx="198" cy="58" r="5"></circle>
+<text x="24" y="111">2</text><text x="24" y="63">3</text>
+<text text-anchor="middle" x="198" y="202">1</text><text x="381" y="203">x</text>
+<text x="222" y="56">f(1) = 3</text><text x="222" y="130">limite = 2</text></svg>
+<figcaption><strong>Valeur et limite.</strong> Les deux côtés tendent vers 2, même si f(1) vaut 3.</figcaption>
+</figure><figure class="lesson-diagram">
+<svg aria-label="Une courbe continue et strictement croissante traverse une fois la droite horizontale y égale k entre a et b." role="img" viewbox="0 0 420 220"><path class="d-axis" d="M44 18v163h354 M40 24l4-6 4 6 M392 177l6 4-6 4"></path>
+<path class="d-guide" d="M44 108h343 M99 154v27 M214 108v73 M344 52v129"></path>
+<path class="d-line" d="M99 154C147 146 178 131 214 108S298 63 344 52"></path>
+<circle class="d-dot" cx="99" cy="154" r="5"></circle><circle class="d-dot" cx="214" cy="108" r="5"></circle><circle class="d-dot" cx="344" cy="52" r="5"></circle>
+<text x="28" y="111">k</text><text text-anchor="middle" x="99" y="202">a</text>
+<text text-anchor="middle" x="214" y="202">c</text><text text-anchor="middle" x="344" y="202">b</text>
+<text x="107" y="172">f(a)</text><text x="351" y="50">f(b)</text></svg>
+<figcaption><strong>TVI.</strong> La continuité assure un passage par k. Ici, la stricte croissance rend ce passage unique.</figcaption>
+</figure><figure class="lesson-diagram">
+<svg aria-label="Les graphes de y égale 2x et y égale x sur 2, avec des axes de même échelle, sont symétriques par rapport à y égale x. Les points (1,2) et (2,1) se correspondent." role="img" viewbox="0 0 420 220"><path class="d-axis" d="M120 16v165h200 M116 22l4-6 4 6 M314 177l6 4-6 4"></path>
+<path class="d-guide" d="M120 181l151-151 M162 97h42v42h-42z"></path>
+<path class="d-line" d="M120 181l77-154"></path>
+<path class="d-alt" d="M120 181l168-84"></path>
+<circle class="d-dot" cx="162" cy="97" r="5"></circle><circle class="d-dot-alt" cx="204" cy="139" r="5"></circle>
+<text x="75" y="75">f(x)=2x</text><text x="220" y="34">y=x</text>
+<text x="211" y="158">f⁻¹(x)=x/2</text>
+<text text-anchor="middle" x="162" y="202">1</text><text text-anchor="middle" x="204" y="202">2</text>
+<text x="101" y="143">1</text><text x="101" y="101">2</text></svg>
+<figcaption><strong>Réciproque.</strong> La réflexion par rapport à y = x échange les coordonnées : (1, 2) devient (2, 1).</figcaption>
+</figure>
+</div>
+<p class="method"><strong>Réflexe :</strong> sépare « calculer la limite », « établir l’existence d’une solution » et « démontrer son unicité ». Chacune de ces tâches demande une justification différente.</p>
+<figure class="interactive" data-interactive="tvi"><figcaption><strong>Explorer le TVI :</strong> f(x)=x³−x−1 sur [1,2]. Déplace le point pour encadrer la racine.</figcaption><label>x = <output>1,00</output><input max="2" min="1" step="0.01" type="range" value="1"/></label><p>f(x) = <strong data-value="">−1,00</strong> · f(1)=−1 et f(2)=5 : une racine existe entre 1 et 2.</p></figure><h3 id="exercices">Exercices et corrigés</h3>
+<div class="resource-practice">
+<section aria-labelledby="lim-radicaux">
+<h4 id="lim-radicaux">1. Une limite avec radicaux</h4>
+<p>Pour 0 &lt; |x| &lt; 1, on pose f(x) = (√(1+x) − √(1−x) − x)/x³. Détermine la limite en 0 sans développement de Taylor, puis donne le prolongement continu en 0.</p>
+<details><summary>Afficher le corrigé de la limite</summary>
+<p>Pose S = √(1+x) + √(1−x). Une première multiplication par le conjugué donne √(1+x) − √(1−x) = 2x/S, donc f(x) = (2−S)/(Sx²).</p>
+<p>Comme S² = 2 + 2√(1−x²), on a (2−S)(2+S) = 2(1−√(1−x²)). Rationalise encore : 1−√(1−x²) = x²/(1+√(1−x²)).</p>
+<p>Il vient f(x) = 2/[S(2+S)(1+√(1−x²))]. Quand x tend vers 0, S tend vers 2 et le dénominateur tend vers 16, des deux côtés. La limite vaut <strong>1/8</strong> ; c’est la valeur du prolongement en 0.</p>
+</details>
+</section>
+<section aria-labelledby="lim-inverse">
+<h4 id="lim-inverse">2. Deux limites d’une réciproque</h4>
+<p>Soit g(x) = x + √x sur [0,+∞[. Prouve que g est une bijection de [0,+∞[ vers [0,+∞[. Pour a ≥ 0, note u(a) = g⁻¹(a). Détermine la limite de u(a)/a² quand a → 0⁺ et de u(a)/a quand a → +∞.</p>
+<details><summary>Afficher le corrigé de la réciproque</summary>
+<p>La fonction g est continue et strictement croissante, g(0) = 0 et g(x) → +∞. Ainsi son image est [0,+∞[, par continuité ; la stricte croissance donne l’unicité de chaque antécédent.</p>
+<p>Écris a = u + √u, avec u = u(a). Pour a &gt; 0, on a u &gt; 0. Comme 0 ≤ √u ≤ a, u tend vers 0 lorsque a → 0⁺. Alors u/a² = 1/(1+√u)² tend vers <strong>1</strong>.</p>
+<p>Quand a → +∞, u tend vers +∞ : autrement, des valeurs bornées de u donneraient des valeurs bornées de a. Finalement, u/a = 1/(1+1/√u) tend vers <strong>1</strong>.</p>
+</details>
+</section>
+</div>
+<h3 id="annales">S'entraîner avec le national</h3><p>Questions issues de sujets réels, reformulées pour la révision. Les corrigés sont rédigés par Kad Academia.</p><div class="resource-practice"><section class="annale"><p class="eyebrow">Extrait du national · énoncé reformulé</p><h4>2025 · PC/SVT · NS-22F, problème partie II, questions 1–3</h4><p>On étudie f(x)=x−(ln x)²/x sur ]0,+∞[. Calculer ses limites aux bornes, trouver une asymptote et montrer que f possède une unique racine α dans ]e⁻¹,1[. Le sujet donne l'inégalité (2ln x−(ln x)²)/x²&lt;1.</p><p><a href="https://moutamadris.ma/wp-content/uploads/2017/11/examen-national-math2025-normal-PC-SVT-SA-BIOF.pdf#page=4" rel="noopener" target="_blank">Consulter la copie du sujet ↗</a></p><details><summary>Afficher la correction détaillée</summary><ol><li>En 0⁺, (ln x)²→+∞ et 1/x→+∞, donc f(x)→−∞ : x=0 est asymptote verticale.</li><li>En +∞, poser t=√x : (ln x)²/x=4(ln t/t)²→0. Alors f(x)−x→0, d'où f(x)→+∞ et l'asymptote y=x.</li><li>La dérivée vaut 1−[2ln x−(ln x)²]/x²&gt;0 par l'inégalité fournie ; f est continue et strictement croissante.</li><li>f(e⁻¹)=e⁻¹−e&lt;0 et f(1)=1&gt;0. Par le TVI, il existe α dans ]e⁻¹,1[ avec f(α)=0. La croissance stricte assure son unicité. Enfin α²=(ln α)² et ln α&lt;0, donc ln α=−α.</li></ol></details></section></div></article><p><a class="btn btn-solid" href="fiches.html#maths">Voir les autres chapitres</a></p><nav aria-label="Navigation entre chapitres" class="chapter-nav"><a href="fiches.html#maths">Tous les chapitres</a><a href="cours-logarithme-neperien.html">Chapitre suivant →</a></nav></div></main><footer class="dark"><div class="wrap"><a href="index.html">Retour à Kad Academia</a></div></footer></body></html>
